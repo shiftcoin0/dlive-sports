@@ -1,96 +1,8 @@
 {
-  "last_updated": "Dec 07, 2026, 03:37:19 AM",
-  "event_count": 86,
+  "last_updated": "Dec 07, 2026, 03:47:16 AM",
+  "event_count": 111,
   "events": {
     "events": [
-      {
-        "title": "Milan vs Parma",
-        "sport": "Football",
-        "sub_category": "Italy Serie A",
-        "status": "LIVE",
-        "is_hot": false,
-        "slug": "italy-serie-a-football-milan-parma-2026-12-06-21-45",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 07, 2026, 01:45:00 AM",
-          "end_time_bst": "Dec 07, 2026, 03:45:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Milan",
-            "flag": "https://i.ibb.co.com/JwDc9ckh/Football.png"
-          },
-          "team_b": {
-            "name": "Parma",
-            "flag": "https://i.ibb.co.com/JwDc9ckh/Football.png"
-          }
-        },
-        "logo": "https://i.ibb.co.com/JwDc9ckh/Football.png",
-        "channels": [
-          {
-            "channel_name": "TNT Sports 1 (GB)",
-            "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796594837&sig=G7o-XwdP9epXqVuTpZ9vYVw90NrHr1IkUlKkDZVHmZM",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796594837&sig=G7o-XwdP9epXqVuTpZ9vYVw90NrHr1IkUlKkDZVHmZM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "https://matchli.st/",
-              "Origin": "https://matchli.st"
-            },
-            "drm_key": null
-          },
-          {
-            "channel_name": "DAZN1 (IT)",
-            "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1796594836&sig=1UgV8JULown2LXswt8pVOKXcbxkJsZS-WnygWIjvlog",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1796594836&sig=1UgV8JULown2LXswt8pVOKXcbxkJsZS-WnygWIjvlog|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "https://matchli.st/",
-              "Origin": "https://matchli.st"
-            },
-            "drm_key": null
-          }
-        ]
-      },
-      {
-        "title": "Olympique Marseille vs Nice",
-        "sport": "Football",
-        "sub_category": "France Ligue 1",
-        "status": "LIVE",
-        "is_hot": false,
-        "slug": "france-ligue-1-football-olympique-marseille-nice-2026-12-06-21-45",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 07, 2026, 01:45:00 AM",
-          "end_time_bst": "Dec 07, 2026, 03:45:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Olympique Marseille",
-            "flag": "https://i.ibb.co.com/JwDc9ckh/Football.png"
-          },
-          "team_b": {
-            "name": "Nice",
-            "flag": "https://i.ibb.co.com/JwDc9ckh/Football.png"
-          }
-        },
-        "logo": "https://i.ibb.co.com/JwDc9ckh/Football.png",
-        "channels": [
-          {
-            "channel_name": "Ligue1+ (FR)",
-            "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=c31eab77556044c97292125cfbfa2364%2Findex.m3u8&e=1796594837&sig=GFeFv-KmcMYygZ3XrXBRp-Q45QCecQf8NeU5aN0AL5I",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=c31eab77556044c97292125cfbfa2364%2Findex.m3u8&e=1796594837&sig=GFeFv-KmcMYygZ3XrXBRp-Q45QCecQf8NeU5aN0AL5I|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "https://matchli.st/",
-              "Origin": "https://matchli.st"
-            },
-            "drm_key": null
-          }
-        ]
-      },
       {
         "title": "San Jose Sharks vs Pittsburgh Penguins",
         "sport": "Hockey",
@@ -118,8 +30,8 @@
           {
             "channel_name": "Sportsnet+ (CA)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=5f58ccc896c81d5fefdf94d70070c622%2Findex.m3u8&e=1796594836&sig=1wCgYfjxGnxAS3x682CIZOa7_nn2tJlRaQDqzNhHShs",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=5f58ccc896c81d5fefdf94d70070c622%2Findex.m3u8&e=1796594836&sig=1wCgYfjxGnxAS3x682CIZOa7_nn2tJlRaQDqzNhHShs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=5f58ccc896c81d5fefdf94d70070c622%2Findex.m3u8&e=1796595433&sig=0ZzLfRHYhTVcmq7zrFTjRxLW8c2-177QJJzJZSREaYE",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=5f58ccc896c81d5fefdf94d70070c622%2Findex.m3u8&e=1796595433&sig=0ZzLfRHYhTVcmq7zrFTjRxLW8c2-177QJJzJZSREaYE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -156,8 +68,8 @@
           {
             "channel_name": "ESPN Deportes (ES)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=9aba7a810e47b32163183d4d9e92840f%2Findex.m3u8&e=1796594837&sig=bvMpUCAz8cY09Ji04c4K32VqdhVjSmjiS2sqEa0whN8",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9aba7a810e47b32163183d4d9e92840f%2Findex.m3u8&e=1796594837&sig=bvMpUCAz8cY09Ji04c4K32VqdhVjSmjiS2sqEa0whN8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=9aba7a810e47b32163183d4d9e92840f%2Findex.m3u8&e=1796595434&sig=TTeyDU-XL20vrJf7eICqK_Ns_FUiVONmoFMzOvhVvUk",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9aba7a810e47b32163183d4d9e92840f%2Findex.m3u8&e=1796595434&sig=TTeyDU-XL20vrJf7eICqK_Ns_FUiVONmoFMzOvhVvUk|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -194,8 +106,8 @@
           {
             "channel_name": "NBA Game Pass (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796594836&sig=4y5OEdpgyO5gdp5wc-6E5eht8RadYGf35oweDUMy2v0",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796594836&sig=4y5OEdpgyO5gdp5wc-6E5eht8RadYGf35oweDUMy2v0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796595434&sig=zNGcJdjYviLN9vpMsBXj2I_k9984wYWKF27_p0GPQU8",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796595434&sig=zNGcJdjYviLN9vpMsBXj2I_k9984wYWKF27_p0GPQU8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -232,8 +144,8 @@
           {
             "channel_name": "Sport TV1 (PT)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1796594836&sig=1O5h8QXa88N_IdJ8fo5KH5tSuh87-nwh9d3simt970c",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1796594836&sig=1O5h8QXa88N_IdJ8fo5KH5tSuh87-nwh9d3simt970c|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1796595433&sig=eFcvUm8nJgBNxVTbWuWBj4V5TwXBvseXkzlbJpUflN4",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1796595433&sig=eFcvUm8nJgBNxVTbWuWBj4V5TwXBvseXkzlbJpUflN4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -270,8 +182,8 @@
           {
             "channel_name": "NFL Sunday Ticket (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=75711b4c58321ffe37e598d58e779e2b%2Findex.m3u8&e=1796594836&sig=_YDFTQXJ7chQxmRL5sR-0FhUrDRLSE2oYtiDr5VPph0",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=75711b4c58321ffe37e598d58e779e2b%2Findex.m3u8&e=1796594836&sig=_YDFTQXJ7chQxmRL5sR-0FhUrDRLSE2oYtiDr5VPph0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=75711b4c58321ffe37e598d58e779e2b%2Findex.m3u8&e=1796595434&sig=5a17Vae1njqjirUqL6vH6a0kneOLhwVEiT7PPDSbUdg",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=75711b4c58321ffe37e598d58e779e2b%2Findex.m3u8&e=1796595434&sig=5a17Vae1njqjirUqL6vH6a0kneOLhwVEiT7PPDSbUdg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -308,8 +220,8 @@
           {
             "channel_name": "NFL Sunday Ticket (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=5825d9248e99dddf41b59f26c2e66424%2Findex.m3u8&e=1796594836&sig=CLGN6vc-XOOUKGfxTdaEkjVoQC0SkJvBLISE-b15esM",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=5825d9248e99dddf41b59f26c2e66424%2Findex.m3u8&e=1796594836&sig=CLGN6vc-XOOUKGfxTdaEkjVoQC0SkJvBLISE-b15esM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=5825d9248e99dddf41b59f26c2e66424%2Findex.m3u8&e=1796595436&sig=w_1o7jjI0AwZtTryNZFJyJlkL3Cv_5MAGoGBYvomAfk",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=5825d9248e99dddf41b59f26c2e66424%2Findex.m3u8&e=1796595436&sig=w_1o7jjI0AwZtTryNZFJyJlkL3Cv_5MAGoGBYvomAfk|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -346,8 +258,8 @@
           {
             "channel_name": "NFL Sunday Ticket (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=f6a214cf886d35a5591087d6a8ca8d58%2Findex.m3u8&e=1796594838&sig=9PvlgdBKKZWHhrzineMa8ev6J--1GkuI8q27xjxS-kM",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f6a214cf886d35a5591087d6a8ca8d58%2Findex.m3u8&e=1796594838&sig=9PvlgdBKKZWHhrzineMa8ev6J--1GkuI8q27xjxS-kM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=f6a214cf886d35a5591087d6a8ca8d58%2Findex.m3u8&e=1796595433&sig=Xncd_6o5Lk9Af6aLLsoKVAbPmd7AJAYx0pQ8s0wsTrg",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f6a214cf886d35a5591087d6a8ca8d58%2Findex.m3u8&e=1796595433&sig=Xncd_6o5Lk9Af6aLLsoKVAbPmd7AJAYx0pQ8s0wsTrg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -384,8 +296,8 @@
           {
             "channel_name": "NFL Sunday Ticket (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=7b145bbd4bf206f377e4cb4a72e4ab03%2Findex.m3u8&e=1796594835&sig=p64yzYF-JUM9IXI10GDfk8CJhlXTaQajLu8M0eT3hBI",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=7b145bbd4bf206f377e4cb4a72e4ab03%2Findex.m3u8&e=1796594835&sig=p64yzYF-JUM9IXI10GDfk8CJhlXTaQajLu8M0eT3hBI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=7b145bbd4bf206f377e4cb4a72e4ab03%2Findex.m3u8&e=1796595434&sig=OrdIGb9gedutWrR_8bVETKX5SCbVjerUhVV3kALZm9M",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=7b145bbd4bf206f377e4cb4a72e4ab03%2Findex.m3u8&e=1796595434&sig=OrdIGb9gedutWrR_8bVETKX5SCbVjerUhVV3kALZm9M|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -399,7 +311,7 @@
         "title": "Milwaukee Bucks vs Utah Jazz",
         "sport": "Basketball",
         "sub_category": "NBA",
-        "status": "UPCOMING",
+        "status": "LIVE",
         "is_hot": false,
         "slug": "nba-basketball-milwaukee-bucks-utah-jazz-2026-12-07-00-00",
         "schedule": {
@@ -422,8 +334,8 @@
           {
             "channel_name": "NBA League Pass (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=efcf0daf38c7d00d886c3002cea356e1%2Findex.m3u8&e=1796594837&sig=lq_jKNb5u5NhbCNDRX26QYEe6cQjgqNd0MC6FXWHjMs",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=efcf0daf38c7d00d886c3002cea356e1%2Findex.m3u8&e=1796594837&sig=lq_jKNb5u5NhbCNDRX26QYEe6cQjgqNd0MC6FXWHjMs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=efcf0daf38c7d00d886c3002cea356e1%2Findex.m3u8&e=1796595434&sig=VUzTkO5EYeyonrfLWKlASEUa55AvxyZfEL35kucOX5A",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=efcf0daf38c7d00d886c3002cea356e1%2Findex.m3u8&e=1796595434&sig=VUzTkO5EYeyonrfLWKlASEUa55AvxyZfEL35kucOX5A|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -437,7 +349,7 @@
         "title": "Nashville Predators vs St. Louis Blues",
         "sport": "Hockey",
         "sub_category": "NHL",
-        "status": "UPCOMING",
+        "status": "LIVE",
         "is_hot": false,
         "slug": "nhl-hockey-nashville-predators-st-louis-blues-2026-12-07-00-00",
         "schedule": {
@@ -460,8 +372,8 @@
           {
             "channel_name": "Sportsnet+ (CA)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=01dcaf29f853f0ca15226bbdb28b5e82%2Findex.m3u8&e=1796594835&sig=AnQGJGbd1t_kTm7i62UI0l4_nJxZLTuNfgqUh0xhVto",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=01dcaf29f853f0ca15226bbdb28b5e82%2Findex.m3u8&e=1796594835&sig=AnQGJGbd1t_kTm7i62UI0l4_nJxZLTuNfgqUh0xhVto|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=01dcaf29f853f0ca15226bbdb28b5e82%2Findex.m3u8&e=1796595436&sig=uJoXk686Zg1ZcslObsssEviaZm9krKX5_v2DSNNhKQI",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=01dcaf29f853f0ca15226bbdb28b5e82%2Findex.m3u8&e=1796595436&sig=uJoXk686Zg1ZcslObsssEviaZm9krKX5_v2DSNNhKQI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -475,7 +387,7 @@
         "title": "River Plate vs Independiente",
         "sport": "Football",
         "sub_category": "Argentina Primera Division",
-        "status": "UPCOMING",
+        "status": "LIVE",
         "is_hot": false,
         "slug": "argentina-primera-division-football-river-plate-independiente-2026-12-07-00-00",
         "schedule": {
@@ -498,8 +410,8 @@
           {
             "channel_name": "TNT Sports (ES)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=92c2fffbaf6e3dffc3a5f96b2da55b53%2Findex.m3u8&e=1796594837&sig=Pjb2W-Mcm60Un-VuE6DXSbXpTklAqAZ3gABbRWPhzVY",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=92c2fffbaf6e3dffc3a5f96b2da55b53%2Findex.m3u8&e=1796594837&sig=Pjb2W-Mcm60Un-VuE6DXSbXpTklAqAZ3gABbRWPhzVY|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=92c2fffbaf6e3dffc3a5f96b2da55b53%2Findex.m3u8&e=1796595435&sig=rt7wKE_JgRLAs1vVXmtJIXblddZY62pJ5UJN1X7HA24",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=92c2fffbaf6e3dffc3a5f96b2da55b53%2Findex.m3u8&e=1796595435&sig=rt7wKE_JgRLAs1vVXmtJIXblddZY62pJ5UJN1X7HA24|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -536,8 +448,8 @@
           {
             "channel_name": "NBA League Pass (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796594835&sig=YqpkrYLp4uu8adjEaFpYPW_hA3T1rl0SRfvG8s2E1vc",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796594835&sig=YqpkrYLp4uu8adjEaFpYPW_hA3T1rl0SRfvG8s2E1vc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796595435&sig=mWIvjHd0y0PgQrB7ak1CSevkNWa92VxnX-GgPdcNwv8",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796595435&sig=mWIvjHd0y0PgQrB7ak1CSevkNWa92VxnX-GgPdcNwv8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -574,8 +486,8 @@
           {
             "channel_name": "NBA League Pass (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796594837&sig=T4pl3a6aOd8oKnLJAdbP4C-V-1Aa7QZI4_TzbpR0HC0",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796594837&sig=T4pl3a6aOd8oKnLJAdbP4C-V-1Aa7QZI4_TzbpR0HC0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796595433&sig=fpCczXxXZuc2xewSmIkxcV1a_XpDM3cfYuhFWP8brHM",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796595433&sig=fpCczXxXZuc2xewSmIkxcV1a_XpDM3cfYuhFWP8brHM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -612,8 +524,8 @@
           {
             "channel_name": "Apple TV (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=ae48836381ea1dc4e923da3a418649bb%2Findex.m3u8&e=1796594835&sig=VZ2mX9DrJnH0oZBSUYrs_yhbstxZGAFd-CUWhq7XDGI",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=ae48836381ea1dc4e923da3a418649bb%2Findex.m3u8&e=1796594835&sig=VZ2mX9DrJnH0oZBSUYrs_yhbstxZGAFd-CUWhq7XDGI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=ae48836381ea1dc4e923da3a418649bb%2Findex.m3u8&e=1796595435&sig=XcAiVVdwvK12l47MTyfdZ4oI7sTdgqze6S3P52Ayxg0",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=ae48836381ea1dc4e923da3a418649bb%2Findex.m3u8&e=1796595435&sig=XcAiVVdwvK12l47MTyfdZ4oI7sTdgqze6S3P52Ayxg0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -650,8 +562,8 @@
           {
             "channel_name": "NBA League Pass (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=1a4e64d8dc4457909cdb26dabbadae3a%2Findex.m3u8&e=1796594837&sig=hRQmBn6vYYmcs7XUKTp1N6PMFlckyUNSaek-2RQUWNI",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1a4e64d8dc4457909cdb26dabbadae3a%2Findex.m3u8&e=1796594837&sig=hRQmBn6vYYmcs7XUKTp1N6PMFlckyUNSaek-2RQUWNI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=1a4e64d8dc4457909cdb26dabbadae3a%2Findex.m3u8&e=1796595435&sig=2tBcreCYQ05gwOjuen5LylFiwXli01FCEkjMLLPkmuw",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1a4e64d8dc4457909cdb26dabbadae3a%2Findex.m3u8&e=1796595435&sig=2tBcreCYQ05gwOjuen5LylFiwXli01FCEkjMLLPkmuw|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -688,8 +600,8 @@
           {
             "channel_name": "NBA League Pass (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=1ff92290efd0ffd2e6948d5d39522456%2Findex.m3u8&e=1796594835&sig=HvohNVJKpxaBS3l3wlmZw84L9M_t1O51S87UkhESKEc",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1ff92290efd0ffd2e6948d5d39522456%2Findex.m3u8&e=1796594835&sig=HvohNVJKpxaBS3l3wlmZw84L9M_t1O51S87UkhESKEc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=1ff92290efd0ffd2e6948d5d39522456%2Findex.m3u8&e=1796595434&sig=LI8LKToEJ4PS5pR0vU0nRrm2IK-Fm0tyC6mTjEwo0Uo",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1ff92290efd0ffd2e6948d5d39522456%2Findex.m3u8&e=1796595434&sig=LI8LKToEJ4PS5pR0vU0nRrm2IK-Fm0tyC6mTjEwo0Uo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -726,8 +638,8 @@
           {
             "channel_name": "Sportsnet+ (CA)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1796594837&sig=wshy5i8niEfh8wtejyHS8VbZN4bgJT8qefzZJRI1UpE",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1796594837&sig=wshy5i8niEfh8wtejyHS8VbZN4bgJT8qefzZJRI1UpE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1796595434&sig=-oWLys1Nd15nvRacBG-0bt3bkVHidGC0IVu2VqL1AkA",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1796595434&sig=-oWLys1Nd15nvRacBG-0bt3bkVHidGC0IVu2VqL1AkA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -764,8 +676,8 @@
           {
             "channel_name": "Sportsnet+ (CA)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=ab65a2596ab462ff14bdfd6ee1055085%2Findex.m3u8&e=1796594836&sig=1UU79sB0vPqdAYfkElAFOP1YmKLar2unHjuZzClJxqc",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=ab65a2596ab462ff14bdfd6ee1055085%2Findex.m3u8&e=1796594836&sig=1UU79sB0vPqdAYfkElAFOP1YmKLar2unHjuZzClJxqc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=ab65a2596ab462ff14bdfd6ee1055085%2Findex.m3u8&e=1796595433&sig=sGQ7d0uHIGCJg-zur_3p9sH7fziuU1s-ZFdJxf5Lfwg",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=ab65a2596ab462ff14bdfd6ee1055085%2Findex.m3u8&e=1796595433&sig=sGQ7d0uHIGCJg-zur_3p9sH7fziuU1s-ZFdJxf5Lfwg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -802,8 +714,8 @@
           {
             "channel_name": "Sportsnet+ (CA)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=3ce16cae309ca17fb913e24603663305%2Findex.m3u8&e=1796594837&sig=TUqi6VKzwbDxA-oEDFa4dMu2CXnUBnZAPSzm3mdQ5KM",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=3ce16cae309ca17fb913e24603663305%2Findex.m3u8&e=1796594837&sig=TUqi6VKzwbDxA-oEDFa4dMu2CXnUBnZAPSzm3mdQ5KM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=3ce16cae309ca17fb913e24603663305%2Findex.m3u8&e=1796595433&sig=AG-xUZC7TWPY_TgRzXu0YO78Sy9tR1a1sjwlThoPOek",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=3ce16cae309ca17fb913e24603663305%2Findex.m3u8&e=1796595433&sig=AG-xUZC7TWPY_TgRzXu0YO78Sy9tR1a1sjwlThoPOek|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -840,8 +752,8 @@
           {
             "channel_name": "Sportsnet+ (CA)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=eed330e6c07b8be08b20dbccdba8d599%2Findex.m3u8&e=1796594838&sig=2u8-pozytYjs5rKVLt-PnKlAHZDCChNGmhORfNM4vIw",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=eed330e6c07b8be08b20dbccdba8d599%2Findex.m3u8&e=1796594838&sig=2u8-pozytYjs5rKVLt-PnKlAHZDCChNGmhORfNM4vIw|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=eed330e6c07b8be08b20dbccdba8d599%2Findex.m3u8&e=1796595434&sig=cRABeXxFeOmaZ7L2evXoB9p0z1TJ2nEpuOFyIkFgiYk",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=eed330e6c07b8be08b20dbccdba8d599%2Findex.m3u8&e=1796595434&sig=cRABeXxFeOmaZ7L2evXoB9p0z1TJ2nEpuOFyIkFgiYk|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -878,8 +790,8 @@
           {
             "channel_name": "TNT Sports (ES)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=92c2fffbaf6e3dffc3a5f96b2da55b53%2Findex.m3u8&e=1796594837&sig=Pjb2W-Mcm60Un-VuE6DXSbXpTklAqAZ3gABbRWPhzVY",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=92c2fffbaf6e3dffc3a5f96b2da55b53%2Findex.m3u8&e=1796594837&sig=Pjb2W-Mcm60Un-VuE6DXSbXpTklAqAZ3gABbRWPhzVY|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=92c2fffbaf6e3dffc3a5f96b2da55b53%2Findex.m3u8&e=1796595435&sig=rt7wKE_JgRLAs1vVXmtJIXblddZY62pJ5UJN1X7HA24",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=92c2fffbaf6e3dffc3a5f96b2da55b53%2Findex.m3u8&e=1796595435&sig=rt7wKE_JgRLAs1vVXmtJIXblddZY62pJ5UJN1X7HA24|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -916,8 +828,8 @@
           {
             "channel_name": "NFL+ (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796594837&sig=G7o-XwdP9epXqVuTpZ9vYVw90NrHr1IkUlKkDZVHmZM",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796594837&sig=G7o-XwdP9epXqVuTpZ9vYVw90NrHr1IkUlKkDZVHmZM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796595435&sig=m5QYVgdV7RPR4o2s_c_0AavC1jnnb9Kw-oEEEoWRkG0",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796595435&sig=m5QYVgdV7RPR4o2s_c_0AavC1jnnb9Kw-oEEEoWRkG0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -954,8 +866,8 @@
           {
             "channel_name": "NBA League Pass (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=634a1c2817f51944e01c462d32db815f%2Findex.m3u8&e=1796594835&sig=edIgKPLngw6Vq2TjvtJvYJDzt1Ppp6kBPaZBPeAiO6M",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=634a1c2817f51944e01c462d32db815f%2Findex.m3u8&e=1796594835&sig=edIgKPLngw6Vq2TjvtJvYJDzt1Ppp6kBPaZBPeAiO6M|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=634a1c2817f51944e01c462d32db815f%2Findex.m3u8&e=1796595434&sig=yNkxv4aSa04Ve8DT6ohMm7dbFD4oUoHDITOSP3Lgcus",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=634a1c2817f51944e01c462d32db815f%2Findex.m3u8&e=1796595434&sig=yNkxv4aSa04Ve8DT6ohMm7dbFD4oUoHDITOSP3Lgcus|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -992,8 +904,8 @@
           {
             "channel_name": "LALIGA TV Hypermotion (ES)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=6f80381755208b4a64b4a9a1e78e3421%2Findex.m3u8&e=1796594836&sig=A3FuY4ycZk1Uac2KzIf25RrbSBKs0YNXc1QVl3JkVhA",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=6f80381755208b4a64b4a9a1e78e3421%2Findex.m3u8&e=1796594836&sig=A3FuY4ycZk1Uac2KzIf25RrbSBKs0YNXc1QVl3JkVhA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=6f80381755208b4a64b4a9a1e78e3421%2Findex.m3u8&e=1796595436&sig=zXzkQg7zjcqLbOtyY-dyu8aojejvYX15i5uJkLjSet4",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=6f80381755208b4a64b4a9a1e78e3421%2Findex.m3u8&e=1796595436&sig=zXzkQg7zjcqLbOtyY-dyu8aojejvYX15i5uJkLjSet4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1030,8 +942,8 @@
           {
             "channel_name": "Diema Sport (BG)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=dad368e7f07d489edc4ab114e3571a3c%2Findex.m3u8&e=1796594836&sig=wFMZJwBjoEaZOCkKt4n2OmBooYn_h6dV1qGxxZRZFkk",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=dad368e7f07d489edc4ab114e3571a3c%2Findex.m3u8&e=1796594836&sig=wFMZJwBjoEaZOCkKt4n2OmBooYn_h6dV1qGxxZRZFkk|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=dad368e7f07d489edc4ab114e3571a3c%2Findex.m3u8&e=1796595435&sig=wJW5hrhOycFZdSk95iveg58TbwNpP0cQ4kgCIDwtNJ8",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=dad368e7f07d489edc4ab114e3571a3c%2Findex.m3u8&e=1796595435&sig=wJW5hrhOycFZdSk95iveg58TbwNpP0cQ4kgCIDwtNJ8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1068,8 +980,8 @@
           {
             "channel_name": "MagentaSport 1 League (GR)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=cd4962547983ab23301e69d3f049cb52%2Findex.m3u8&e=1796594836&sig=yf5xqW_ec-frvFt86jpn0m5Ck0dttc55TBy81ST8BUY",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=cd4962547983ab23301e69d3f049cb52%2Findex.m3u8&e=1796594836&sig=yf5xqW_ec-frvFt86jpn0m5Ck0dttc55TBy81ST8BUY|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=cd4962547983ab23301e69d3f049cb52%2Findex.m3u8&e=1796595435&sig=WZ9v4D-qaV1tQOQrZ4IR4lPI6du8KSENifiH6H_mL38",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=cd4962547983ab23301e69d3f049cb52%2Findex.m3u8&e=1796595435&sig=WZ9v4D-qaV1tQOQrZ4IR4lPI6du8KSENifiH6H_mL38|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1106,8 +1018,8 @@
           {
             "channel_name": "MAX Sport 1 (HR)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=1740f3a6a4bce3eb58cac3fcda4fdb1e%2Findex.m3u8&e=1796594836&sig=mDU_JWtiNrl2YiorF_mUf3T8QaM3LsJMFwUoF_kgnuE",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1740f3a6a4bce3eb58cac3fcda4fdb1e%2Findex.m3u8&e=1796594836&sig=mDU_JWtiNrl2YiorF_mUf3T8QaM3LsJMFwUoF_kgnuE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=1740f3a6a4bce3eb58cac3fcda4fdb1e%2Findex.m3u8&e=1796595434&sig=0QqF9JhNxVaPL52LZlAaUnjZnwfmazs45ALnakjwzMo",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1740f3a6a4bce3eb58cac3fcda4fdb1e%2Findex.m3u8&e=1796595434&sig=0QqF9JhNxVaPL52LZlAaUnjZnwfmazs45ALnakjwzMo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1144,8 +1056,8 @@
           {
             "channel_name": "beIN Sports 1 (TR)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=c39a7e658e9c50b484d2e841aebb3181%2Findex.m3u8&e=1796594837&sig=fZOpxLvGlSholOdap-3SYLF5ngHYQe4evLUem10JWJs",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=c39a7e658e9c50b484d2e841aebb3181%2Findex.m3u8&e=1796594837&sig=fZOpxLvGlSholOdap-3SYLF5ngHYQe4evLUem10JWJs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=c39a7e658e9c50b484d2e841aebb3181%2Findex.m3u8&e=1796595433&sig=tU5bgPhJ-qG93QtMO5K_dAEUD75fj-IzrIatSltFMcw",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=c39a7e658e9c50b484d2e841aebb3181%2Findex.m3u8&e=1796595433&sig=tU5bgPhJ-qG93QtMO5K_dAEUD75fj-IzrIatSltFMcw|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1182,8 +1094,8 @@
           {
             "channel_name": "LALIGA TV Hypermotion (ES)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=6f80381755208b4a64b4a9a1e78e3421%2Findex.m3u8&e=1796594836&sig=A3FuY4ycZk1Uac2KzIf25RrbSBKs0YNXc1QVl3JkVhA",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=6f80381755208b4a64b4a9a1e78e3421%2Findex.m3u8&e=1796594836&sig=A3FuY4ycZk1Uac2KzIf25RrbSBKs0YNXc1QVl3JkVhA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=6f80381755208b4a64b4a9a1e78e3421%2Findex.m3u8&e=1796595436&sig=zXzkQg7zjcqLbOtyY-dyu8aojejvYX15i5uJkLjSet4",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=6f80381755208b4a64b4a9a1e78e3421%2Findex.m3u8&e=1796595436&sig=zXzkQg7zjcqLbOtyY-dyu8aojejvYX15i5uJkLjSet4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1220,8 +1132,8 @@
           {
             "channel_name": "DAZN1 (IT)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1796594836&sig=1UgV8JULown2LXswt8pVOKXcbxkJsZS-WnygWIjvlog",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1796594836&sig=1UgV8JULown2LXswt8pVOKXcbxkJsZS-WnygWIjvlog|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1796595433&sig=Fmau8AjM85Z0_UqvPbH20wxyjKkEaCr9XhYacn9P-f4",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1796595433&sig=Fmau8AjM85Z0_UqvPbH20wxyjKkEaCr9XhYacn9P-f4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1258,8 +1170,8 @@
           {
             "channel_name": "Sportsnet+ (CA)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796594837&sig=G7o-XwdP9epXqVuTpZ9vYVw90NrHr1IkUlKkDZVHmZM",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796594837&sig=G7o-XwdP9epXqVuTpZ9vYVw90NrHr1IkUlKkDZVHmZM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796595435&sig=m5QYVgdV7RPR4o2s_c_0AavC1jnnb9Kw-oEEEoWRkG0",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796595435&sig=m5QYVgdV7RPR4o2s_c_0AavC1jnnb9Kw-oEEEoWRkG0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1270,8 +1182,8 @@
           {
             "channel_name": "TV6 (SE)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=a75f0eef2e8b0b9094514379b1a8ca3a%2Findex.m3u8&e=1796594837&sig=PZ5WmAkHJNoCdrciFM2Ll1rQ0AEOKlKKFb1dYMNcSb4",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=a75f0eef2e8b0b9094514379b1a8ca3a%2Findex.m3u8&e=1796594837&sig=PZ5WmAkHJNoCdrciFM2Ll1rQ0AEOKlKKFb1dYMNcSb4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=a75f0eef2e8b0b9094514379b1a8ca3a%2Findex.m3u8&e=1796595434&sig=TWS21uzpcRHptYi7ZYS_q3L6FTl5aGH1fBvg7Tv0Bfk",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=a75f0eef2e8b0b9094514379b1a8ca3a%2Findex.m3u8&e=1796595434&sig=TWS21uzpcRHptYi7ZYS_q3L6FTl5aGH1fBvg7Tv0Bfk|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1308,8 +1220,8 @@
           {
             "channel_name": "Canal+ Sport 3 (PL)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=236891f4057e4b7b95512d0ecfac29e1%2Findex.m3u8&e=1796594835&sig=6-SdkS_vk5HbHbYDOh11hxPr652-_WAh2Sy6JKiKAlM",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=236891f4057e4b7b95512d0ecfac29e1%2Findex.m3u8&e=1796594835&sig=6-SdkS_vk5HbHbYDOh11hxPr652-_WAh2Sy6JKiKAlM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=236891f4057e4b7b95512d0ecfac29e1%2Findex.m3u8&e=1796595436&sig=AL4orD59X8romKEn-d-EHKEj09hzysFkQ3jA1DrGkOg",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=236891f4057e4b7b95512d0ecfac29e1%2Findex.m3u8&e=1796595436&sig=AL4orD59X8romKEn-d-EHKEj09hzysFkQ3jA1DrGkOg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1346,8 +1258,8 @@
           {
             "channel_name": "TV2 Sport X (DK)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=f653d03c61441af6c609634af849e9ea%2Findex.m3u8&e=1796594836&sig=b2AYouChS_HssOTt2HNFfcZcDKUCQP_WR8Y6rAhr4Yc",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f653d03c61441af6c609634af849e9ea%2Findex.m3u8&e=1796594836&sig=b2AYouChS_HssOTt2HNFfcZcDKUCQP_WR8Y6rAhr4Yc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=f653d03c61441af6c609634af849e9ea%2Findex.m3u8&e=1796595434&sig=roV2MZOqS6w6o6XVWWjyoqpf_PRGtS-bosMhK46WqOQ",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f653d03c61441af6c609634af849e9ea%2Findex.m3u8&e=1796595434&sig=roV2MZOqS6w6o6XVWWjyoqpf_PRGtS-bosMhK46WqOQ|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1384,8 +1296,8 @@
           {
             "channel_name": "Sky Sport Calcio (IT)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1796594836&sig=1UgV8JULown2LXswt8pVOKXcbxkJsZS-WnygWIjvlog",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1796594836&sig=1UgV8JULown2LXswt8pVOKXcbxkJsZS-WnygWIjvlog|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1796595433&sig=Fmau8AjM85Z0_UqvPbH20wxyjKkEaCr9XhYacn9P-f4",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1796595433&sig=Fmau8AjM85Z0_UqvPbH20wxyjKkEaCr9XhYacn9P-f4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1422,8 +1334,8 @@
           {
             "channel_name": "Sky Sports Football (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796594837&sig=T4pl3a6aOd8oKnLJAdbP4C-V-1Aa7QZI4_TzbpR0HC0",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796594837&sig=T4pl3a6aOd8oKnLJAdbP4C-V-1Aa7QZI4_TzbpR0HC0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796595433&sig=fpCczXxXZuc2xewSmIkxcV1a_XpDM3cfYuhFWP8brHM",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796595433&sig=fpCczXxXZuc2xewSmIkxcV1a_XpDM3cfYuhFWP8brHM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1460,8 +1372,8 @@
           {
             "channel_name": "ESPN Deportes (ES)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=9aba7a810e47b32163183d4d9e92840f%2Findex.m3u8&e=1796594837&sig=bvMpUCAz8cY09Ji04c4K32VqdhVjSmjiS2sqEa0whN8",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9aba7a810e47b32163183d4d9e92840f%2Findex.m3u8&e=1796594837&sig=bvMpUCAz8cY09Ji04c4K32VqdhVjSmjiS2sqEa0whN8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=9aba7a810e47b32163183d4d9e92840f%2Findex.m3u8&e=1796595434&sig=TTeyDU-XL20vrJf7eICqK_Ns_FUiVONmoFMzOvhVvUk",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9aba7a810e47b32163183d4d9e92840f%2Findex.m3u8&e=1796595434&sig=TTeyDU-XL20vrJf7eICqK_Ns_FUiVONmoFMzOvhVvUk|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1498,8 +1410,8 @@
           {
             "channel_name": "Sport TV1 (PT)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1796594836&sig=1O5h8QXa88N_IdJ8fo5KH5tSuh87-nwh9d3simt970c",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1796594836&sig=1O5h8QXa88N_IdJ8fo5KH5tSuh87-nwh9d3simt970c|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1796595433&sig=eFcvUm8nJgBNxVTbWuWBj4V5TwXBvseXkzlbJpUflN4",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1796595433&sig=eFcvUm8nJgBNxVTbWuWBj4V5TwXBvseXkzlbJpUflN4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1536,8 +1448,8 @@
           {
             "channel_name": "NBA League Pass (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796594836&sig=4y5OEdpgyO5gdp5wc-6E5eht8RadYGf35oweDUMy2v0",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796594836&sig=4y5OEdpgyO5gdp5wc-6E5eht8RadYGf35oweDUMy2v0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796595434&sig=zNGcJdjYviLN9vpMsBXj2I_k9984wYWKF27_p0GPQU8",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796595434&sig=zNGcJdjYviLN9vpMsBXj2I_k9984wYWKF27_p0GPQU8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1574,8 +1486,8 @@
           {
             "channel_name": "Sportsnet+ (CA)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=1a4e64d8dc4457909cdb26dabbadae3a%2Findex.m3u8&e=1796594837&sig=hRQmBn6vYYmcs7XUKTp1N6PMFlckyUNSaek-2RQUWNI",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1a4e64d8dc4457909cdb26dabbadae3a%2Findex.m3u8&e=1796594837&sig=hRQmBn6vYYmcs7XUKTp1N6PMFlckyUNSaek-2RQUWNI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=1a4e64d8dc4457909cdb26dabbadae3a%2Findex.m3u8&e=1796595435&sig=2tBcreCYQ05gwOjuen5LylFiwXli01FCEkjMLLPkmuw",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1a4e64d8dc4457909cdb26dabbadae3a%2Findex.m3u8&e=1796595435&sig=2tBcreCYQ05gwOjuen5LylFiwXli01FCEkjMLLPkmuw|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1612,8 +1524,8 @@
           {
             "channel_name": "Sportsnet+ (CA)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=1ff92290efd0ffd2e6948d5d39522456%2Findex.m3u8&e=1796594835&sig=HvohNVJKpxaBS3l3wlmZw84L9M_t1O51S87UkhESKEc",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1ff92290efd0ffd2e6948d5d39522456%2Findex.m3u8&e=1796594835&sig=HvohNVJKpxaBS3l3wlmZw84L9M_t1O51S87UkhESKEc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=1ff92290efd0ffd2e6948d5d39522456%2Findex.m3u8&e=1796595434&sig=LI8LKToEJ4PS5pR0vU0nRrm2IK-Fm0tyC6mTjEwo0Uo",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1ff92290efd0ffd2e6948d5d39522456%2Findex.m3u8&e=1796595434&sig=LI8LKToEJ4PS5pR0vU0nRrm2IK-Fm0tyC6mTjEwo0Uo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1650,8 +1562,8 @@
           {
             "channel_name": "NBA League Pass (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=efcf0daf38c7d00d886c3002cea356e1%2Findex.m3u8&e=1796594837&sig=lq_jKNb5u5NhbCNDRX26QYEe6cQjgqNd0MC6FXWHjMs",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=efcf0daf38c7d00d886c3002cea356e1%2Findex.m3u8&e=1796594837&sig=lq_jKNb5u5NhbCNDRX26QYEe6cQjgqNd0MC6FXWHjMs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=efcf0daf38c7d00d886c3002cea356e1%2Findex.m3u8&e=1796595434&sig=VUzTkO5EYeyonrfLWKlASEUa55AvxyZfEL35kucOX5A",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=efcf0daf38c7d00d886c3002cea356e1%2Findex.m3u8&e=1796595434&sig=VUzTkO5EYeyonrfLWKlASEUa55AvxyZfEL35kucOX5A|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1688,8 +1600,8 @@
           {
             "channel_name": "NBA League Pass (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796594835&sig=YqpkrYLp4uu8adjEaFpYPW_hA3T1rl0SRfvG8s2E1vc",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796594835&sig=YqpkrYLp4uu8adjEaFpYPW_hA3T1rl0SRfvG8s2E1vc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796595435&sig=mWIvjHd0y0PgQrB7ak1CSevkNWa92VxnX-GgPdcNwv8",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796595435&sig=mWIvjHd0y0PgQrB7ak1CSevkNWa92VxnX-GgPdcNwv8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1726,8 +1638,8 @@
           {
             "channel_name": "NBA League Pass (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796594837&sig=T4pl3a6aOd8oKnLJAdbP4C-V-1Aa7QZI4_TzbpR0HC0",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796594837&sig=T4pl3a6aOd8oKnLJAdbP4C-V-1Aa7QZI4_TzbpR0HC0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796595433&sig=fpCczXxXZuc2xewSmIkxcV1a_XpDM3cfYuhFWP8brHM",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796595433&sig=fpCczXxXZuc2xewSmIkxcV1a_XpDM3cfYuhFWP8brHM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1764,8 +1676,8 @@
           {
             "channel_name": "NFL+ (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796594837&sig=G7o-XwdP9epXqVuTpZ9vYVw90NrHr1IkUlKkDZVHmZM",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796594837&sig=G7o-XwdP9epXqVuTpZ9vYVw90NrHr1IkUlKkDZVHmZM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796595435&sig=m5QYVgdV7RPR4o2s_c_0AavC1jnnb9Kw-oEEEoWRkG0",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796595435&sig=m5QYVgdV7RPR4o2s_c_0AavC1jnnb9Kw-oEEEoWRkG0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1802,8 +1714,8 @@
           {
             "channel_name": "Sportsnet+ (CA)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=634a1c2817f51944e01c462d32db815f%2Findex.m3u8&e=1796594835&sig=edIgKPLngw6Vq2TjvtJvYJDzt1Ppp6kBPaZBPeAiO6M",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=634a1c2817f51944e01c462d32db815f%2Findex.m3u8&e=1796594835&sig=edIgKPLngw6Vq2TjvtJvYJDzt1Ppp6kBPaZBPeAiO6M|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=634a1c2817f51944e01c462d32db815f%2Findex.m3u8&e=1796595434&sig=yNkxv4aSa04Ve8DT6ohMm7dbFD4oUoHDITOSP3Lgcus",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=634a1c2817f51944e01c462d32db815f%2Findex.m3u8&e=1796595434&sig=yNkxv4aSa04Ve8DT6ohMm7dbFD4oUoHDITOSP3Lgcus|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1840,8 +1752,8 @@
           {
             "channel_name": "Liiga TV (FI)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=f95837b960746ac94cf68110411e25c4%2Findex.m3u8&e=1796594837&sig=NR2Jcyuo9KMrMf63MkRn6z8JeOU4WwE016BZjtLega0",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f95837b960746ac94cf68110411e25c4%2Findex.m3u8&e=1796594837&sig=NR2Jcyuo9KMrMf63MkRn6z8JeOU4WwE016BZjtLega0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=f95837b960746ac94cf68110411e25c4%2Findex.m3u8&e=1796595433&sig=Sw2hPSiZzT30NqWdm14vPGfl_fsMgszmgtuklhN8M14",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f95837b960746ac94cf68110411e25c4%2Findex.m3u8&e=1796595433&sig=Sw2hPSiZzT30NqWdm14vPGfl_fsMgszmgtuklhN8M14|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1878,8 +1790,8 @@
           {
             "channel_name": "MTV Max (FI)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=3cd25b0b3db256d838549b42bc24f198%2Findex.m3u8&e=1796594835&sig=_vn6S3qwcATcM07XXBv9SzGHWept6Hu0jajZWztbXAw",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=3cd25b0b3db256d838549b42bc24f198%2Findex.m3u8&e=1796594835&sig=_vn6S3qwcATcM07XXBv9SzGHWept6Hu0jajZWztbXAw|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=3cd25b0b3db256d838549b42bc24f198%2Findex.m3u8&e=1796595436&sig=4oW4LySoBH-oqFlcrqsF0tUEejWHhRq-qre5pLfndPE",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=3cd25b0b3db256d838549b42bc24f198%2Findex.m3u8&e=1796595436&sig=4oW4LySoBH-oqFlcrqsF0tUEejWHhRq-qre5pLfndPE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1916,8 +1828,8 @@
           {
             "channel_name": "MTV Urheilu 3 (FI)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=1a4a7f37a94c2ef783e343d07e6aae27%2Findex.m3u8&e=1796594835&sig=I7B9mxTZ9lx7ULGxXUN3T7vwxyeVp8rxMOzgB2g_99g",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1a4a7f37a94c2ef783e343d07e6aae27%2Findex.m3u8&e=1796594835&sig=I7B9mxTZ9lx7ULGxXUN3T7vwxyeVp8rxMOzgB2g_99g|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=1a4a7f37a94c2ef783e343d07e6aae27%2Findex.m3u8&e=1796595434&sig=HR4Lg2UTerK-QBRaQ6jusOnXcyiv3o6TKO9f0vMRbhc",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1a4a7f37a94c2ef783e343d07e6aae27%2Findex.m3u8&e=1796595434&sig=HR4Lg2UTerK-QBRaQ6jusOnXcyiv3o6TKO9f0vMRbhc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1954,8 +1866,8 @@
           {
             "channel_name": "Liiga TV (FI)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=c3dd1269c019240017cdedf5304b4bc9%2Findex.m3u8&e=1796594838&sig=Q5O3RkQH31G-lVi-pNYzJBF9qJSPwKrmFSJEVCQVuPQ",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=c3dd1269c019240017cdedf5304b4bc9%2Findex.m3u8&e=1796594838&sig=Q5O3RkQH31G-lVi-pNYzJBF9qJSPwKrmFSJEVCQVuPQ|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=c3dd1269c019240017cdedf5304b4bc9%2Findex.m3u8&e=1796595435&sig=Dy04sUTnF8Skbb3Jv8y-bYVI0-DZ4fPXo-3BX7eFkGw",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=c3dd1269c019240017cdedf5304b4bc9%2Findex.m3u8&e=1796595435&sig=Dy04sUTnF8Skbb3Jv8y-bYVI0-DZ4fPXo-3BX7eFkGw|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -1992,8 +1904,8 @@
           {
             "channel_name": "TNT Sports 4 (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796594835&sig=YqpkrYLp4uu8adjEaFpYPW_hA3T1rl0SRfvG8s2E1vc",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796594835&sig=YqpkrYLp4uu8adjEaFpYPW_hA3T1rl0SRfvG8s2E1vc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796595435&sig=mWIvjHd0y0PgQrB7ak1CSevkNWa92VxnX-GgPdcNwv8",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796595435&sig=mWIvjHd0y0PgQrB7ak1CSevkNWa92VxnX-GgPdcNwv8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2004,8 +1916,8 @@
           {
             "channel_name": "TUDN (ES)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=f7f64d8fee34a109d4926c9fedc01dec%2Findex.m3u8&e=1796594836&sig=0cP94EDIgmQCny3OzH3B9vhzsBDcFsDAW97a31MG6JU",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f7f64d8fee34a109d4926c9fedc01dec%2Findex.m3u8&e=1796594836&sig=0cP94EDIgmQCny3OzH3B9vhzsBDcFsDAW97a31MG6JU|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=f7f64d8fee34a109d4926c9fedc01dec%2Findex.m3u8&e=1796595433&sig=37TIAm5bXhZnmcUKb-ptZfLemRTYnaRkt4ShnWjQbP8",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f7f64d8fee34a109d4926c9fedc01dec%2Findex.m3u8&e=1796595433&sig=37TIAm5bXhZnmcUKb-ptZfLemRTYnaRkt4ShnWjQbP8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2042,8 +1954,8 @@
           {
             "channel_name": "Paramount+ (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=1ff92290efd0ffd2e6948d5d39522456%2Findex.m3u8&e=1796594835&sig=HvohNVJKpxaBS3l3wlmZw84L9M_t1O51S87UkhESKEc",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1ff92290efd0ffd2e6948d5d39522456%2Findex.m3u8&e=1796594835&sig=HvohNVJKpxaBS3l3wlmZw84L9M_t1O51S87UkhESKEc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=1ff92290efd0ffd2e6948d5d39522456%2Findex.m3u8&e=1796595434&sig=LI8LKToEJ4PS5pR0vU0nRrm2IK-Fm0tyC6mTjEwo0Uo",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1ff92290efd0ffd2e6948d5d39522456%2Findex.m3u8&e=1796595434&sig=LI8LKToEJ4PS5pR0vU0nRrm2IK-Fm0tyC6mTjEwo0Uo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2080,8 +1992,8 @@
           {
             "channel_name": "TV4 Hockey (SE)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=967ad451871741a480fac9595c942e5c%2Findex.m3u8&e=1796594836&sig=lBAKiNKSKjYCKwf2AWU2KFDEmca4EVZAspQZ9NPz2cE",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=967ad451871741a480fac9595c942e5c%2Findex.m3u8&e=1796594836&sig=lBAKiNKSKjYCKwf2AWU2KFDEmca4EVZAspQZ9NPz2cE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=967ad451871741a480fac9595c942e5c%2Findex.m3u8&e=1796595434&sig=eHMN0DPvtGFNpq5DhqEye6u_IQGRU_WBzNgAtVYPWKA",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=967ad451871741a480fac9595c942e5c%2Findex.m3u8&e=1796595434&sig=eHMN0DPvtGFNpq5DhqEye6u_IQGRU_WBzNgAtVYPWKA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2118,8 +2030,8 @@
           {
             "channel_name": "Magenta Sport (DE)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=e0fb624f5ff1cdd17251c43b5487e6f4%2Findex.m3u8&e=1796594835&sig=Uvm2lzYRFf6t5yO37D9m-DCXnHLJ0K9fgZvy9tKa2_I",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=e0fb624f5ff1cdd17251c43b5487e6f4%2Findex.m3u8&e=1796594835&sig=Uvm2lzYRFf6t5yO37D9m-DCXnHLJ0K9fgZvy9tKa2_I|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=e0fb624f5ff1cdd17251c43b5487e6f4%2Findex.m3u8&e=1796595435&sig=8Gh1rvHmVD0s5Q07yb4Si5lCKSXEAskstZPuYAwx_vQ",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=e0fb624f5ff1cdd17251c43b5487e6f4%2Findex.m3u8&e=1796595435&sig=8Gh1rvHmVD0s5Q07yb4Si5lCKSXEAskstZPuYAwx_vQ|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2156,8 +2068,8 @@
           {
             "channel_name": "Magenta Sport (DE)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=7437dc59183bb16ebc475580c4cee076%2Findex.m3u8&e=1796594837&sig=9WuzEyQeQeatqDSuoEmydVE_s51MZrFutJEukk82KRc",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=7437dc59183bb16ebc475580c4cee076%2Findex.m3u8&e=1796594837&sig=9WuzEyQeQeatqDSuoEmydVE_s51MZrFutJEukk82KRc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=7437dc59183bb16ebc475580c4cee076%2Findex.m3u8&e=1796595433&sig=5ltwZzsfdDRbEdYdkEIyNYRZzeFV9JkjGi45msCKgfY",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=7437dc59183bb16ebc475580c4cee076%2Findex.m3u8&e=1796595433&sig=5ltwZzsfdDRbEdYdkEIyNYRZzeFV9JkjGi45msCKgfY|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2194,8 +2106,8 @@
           {
             "channel_name": "Magenta Sport (DE)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=ff2596f8f855e3e2f224518feb937c8c%2Findex.m3u8&e=1796594836&sig=DLDPaJwEmW0-4IOJqfURZ-WURgb5v-iIvOgQWxMs3qA",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=ff2596f8f855e3e2f224518feb937c8c%2Findex.m3u8&e=1796594836&sig=DLDPaJwEmW0-4IOJqfURZ-WURgb5v-iIvOgQWxMs3qA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=ff2596f8f855e3e2f224518feb937c8c%2Findex.m3u8&e=1796595436&sig=71aqOaaGQO6xm2i4EI6BuViJugHQv-8WlyYoM3ThWBM",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=ff2596f8f855e3e2f224518feb937c8c%2Findex.m3u8&e=1796595436&sig=71aqOaaGQO6xm2i4EI6BuViJugHQv-8WlyYoM3ThWBM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2232,8 +2144,8 @@
           {
             "channel_name": "Magenta Sport (DE)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=3bc7b152b1a24a36514887f5cfeef106%2Findex.m3u8&e=1796594835&sig=3bOvUdNgpy34vWTjEVxzA_JQYTFxQ8x3DEufWzsIaZA",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=3bc7b152b1a24a36514887f5cfeef106%2Findex.m3u8&e=1796594835&sig=3bOvUdNgpy34vWTjEVxzA_JQYTFxQ8x3DEufWzsIaZA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=3bc7b152b1a24a36514887f5cfeef106%2Findex.m3u8&e=1796595435&sig=6hmTvnad9Wc1onUK9witZBlEJRQYCibKcvK7usZ1Ids",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=3bc7b152b1a24a36514887f5cfeef106%2Findex.m3u8&e=1796595435&sig=6hmTvnad9Wc1onUK9witZBlEJRQYCibKcvK7usZ1Ids|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2270,8 +2182,8 @@
           {
             "channel_name": "Sky Sports+ (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=75711b4c58321ffe37e598d58e779e2b%2Findex.m3u8&e=1796594836&sig=_YDFTQXJ7chQxmRL5sR-0FhUrDRLSE2oYtiDr5VPph0",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=75711b4c58321ffe37e598d58e779e2b%2Findex.m3u8&e=1796594836&sig=_YDFTQXJ7chQxmRL5sR-0FhUrDRLSE2oYtiDr5VPph0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=75711b4c58321ffe37e598d58e779e2b%2Findex.m3u8&e=1796595434&sig=5a17Vae1njqjirUqL6vH6a0kneOLhwVEiT7PPDSbUdg",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=75711b4c58321ffe37e598d58e779e2b%2Findex.m3u8&e=1796595434&sig=5a17Vae1njqjirUqL6vH6a0kneOLhwVEiT7PPDSbUdg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2308,8 +2220,8 @@
           {
             "channel_name": "Sky Sports+ (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=5825d9248e99dddf41b59f26c2e66424%2Findex.m3u8&e=1796594836&sig=CLGN6vc-XOOUKGfxTdaEkjVoQC0SkJvBLISE-b15esM",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=5825d9248e99dddf41b59f26c2e66424%2Findex.m3u8&e=1796594836&sig=CLGN6vc-XOOUKGfxTdaEkjVoQC0SkJvBLISE-b15esM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=5825d9248e99dddf41b59f26c2e66424%2Findex.m3u8&e=1796595436&sig=w_1o7jjI0AwZtTryNZFJyJlkL3Cv_5MAGoGBYvomAfk",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=5825d9248e99dddf41b59f26c2e66424%2Findex.m3u8&e=1796595436&sig=w_1o7jjI0AwZtTryNZFJyJlkL3Cv_5MAGoGBYvomAfk|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2346,8 +2258,8 @@
           {
             "channel_name": "Sky Sports+ (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=f6a214cf886d35a5591087d6a8ca8d58%2Findex.m3u8&e=1796594838&sig=9PvlgdBKKZWHhrzineMa8ev6J--1GkuI8q27xjxS-kM",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f6a214cf886d35a5591087d6a8ca8d58%2Findex.m3u8&e=1796594838&sig=9PvlgdBKKZWHhrzineMa8ev6J--1GkuI8q27xjxS-kM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=f6a214cf886d35a5591087d6a8ca8d58%2Findex.m3u8&e=1796595433&sig=Xncd_6o5Lk9Af6aLLsoKVAbPmd7AJAYx0pQ8s0wsTrg",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f6a214cf886d35a5591087d6a8ca8d58%2Findex.m3u8&e=1796595433&sig=Xncd_6o5Lk9Af6aLLsoKVAbPmd7AJAYx0pQ8s0wsTrg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2384,8 +2296,8 @@
           {
             "channel_name": "Sky Sports+ (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=7b145bbd4bf206f377e4cb4a72e4ab03%2Findex.m3u8&e=1796594835&sig=p64yzYF-JUM9IXI10GDfk8CJhlXTaQajLu8M0eT3hBI",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=7b145bbd4bf206f377e4cb4a72e4ab03%2Findex.m3u8&e=1796594835&sig=p64yzYF-JUM9IXI10GDfk8CJhlXTaQajLu8M0eT3hBI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=7b145bbd4bf206f377e4cb4a72e4ab03%2Findex.m3u8&e=1796595434&sig=OrdIGb9gedutWrR_8bVETKX5SCbVjerUhVV3kALZm9M",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=7b145bbd4bf206f377e4cb4a72e4ab03%2Findex.m3u8&e=1796595434&sig=OrdIGb9gedutWrR_8bVETKX5SCbVjerUhVV3kALZm9M|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2422,8 +2334,8 @@
           {
             "channel_name": "Sky Sports+ (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=ab65a2596ab462ff14bdfd6ee1055085%2Findex.m3u8&e=1796594836&sig=1UU79sB0vPqdAYfkElAFOP1YmKLar2unHjuZzClJxqc",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=ab65a2596ab462ff14bdfd6ee1055085%2Findex.m3u8&e=1796594836&sig=1UU79sB0vPqdAYfkElAFOP1YmKLar2unHjuZzClJxqc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=ab65a2596ab462ff14bdfd6ee1055085%2Findex.m3u8&e=1796595433&sig=sGQ7d0uHIGCJg-zur_3p9sH7fziuU1s-ZFdJxf5Lfwg",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=ab65a2596ab462ff14bdfd6ee1055085%2Findex.m3u8&e=1796595433&sig=sGQ7d0uHIGCJg-zur_3p9sH7fziuU1s-ZFdJxf5Lfwg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2460,8 +2372,8 @@
           {
             "channel_name": "Sky Sports+ (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=3ce16cae309ca17fb913e24603663305%2Findex.m3u8&e=1796594837&sig=TUqi6VKzwbDxA-oEDFa4dMu2CXnUBnZAPSzm3mdQ5KM",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=3ce16cae309ca17fb913e24603663305%2Findex.m3u8&e=1796594837&sig=TUqi6VKzwbDxA-oEDFa4dMu2CXnUBnZAPSzm3mdQ5KM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=3ce16cae309ca17fb913e24603663305%2Findex.m3u8&e=1796595433&sig=AG-xUZC7TWPY_TgRzXu0YO78Sy9tR1a1sjwlThoPOek",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=3ce16cae309ca17fb913e24603663305%2Findex.m3u8&e=1796595433&sig=AG-xUZC7TWPY_TgRzXu0YO78Sy9tR1a1sjwlThoPOek|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2498,8 +2410,8 @@
           {
             "channel_name": "TNT Sports 1 (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796594837&sig=G7o-XwdP9epXqVuTpZ9vYVw90NrHr1IkUlKkDZVHmZM",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796594837&sig=G7o-XwdP9epXqVuTpZ9vYVw90NrHr1IkUlKkDZVHmZM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796595435&sig=m5QYVgdV7RPR4o2s_c_0AavC1jnnb9Kw-oEEEoWRkG0",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796595435&sig=m5QYVgdV7RPR4o2s_c_0AavC1jnnb9Kw-oEEEoWRkG0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2510,8 +2422,8 @@
           {
             "channel_name": "Canal+ Foot (FR)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=131aad542969f2e906086706986d6698%2Findex.m3u8&e=1796594836&sig=ZZmlHfrEdIOFCBLPGt95bgEuRvJ29dLm51lJwVssGRM",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=131aad542969f2e906086706986d6698%2Findex.m3u8&e=1796594836&sig=ZZmlHfrEdIOFCBLPGt95bgEuRvJ29dLm51lJwVssGRM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=131aad542969f2e906086706986d6698%2Findex.m3u8&e=1796595434&sig=8y3Sz5H_W9PF90SxwMbPbr4-7dkLtVAzgW0pSk2IbRs",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=131aad542969f2e906086706986d6698%2Findex.m3u8&e=1796595434&sig=8y3Sz5H_W9PF90SxwMbPbr4-7dkLtVAzgW0pSk2IbRs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2548,8 +2460,8 @@
           {
             "channel_name": "TNT Sports 2 (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796594836&sig=4y5OEdpgyO5gdp5wc-6E5eht8RadYGf35oweDUMy2v0",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796594836&sig=4y5OEdpgyO5gdp5wc-6E5eht8RadYGf35oweDUMy2v0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796595434&sig=zNGcJdjYviLN9vpMsBXj2I_k9984wYWKF27_p0GPQU8",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796595434&sig=zNGcJdjYviLN9vpMsBXj2I_k9984wYWKF27_p0GPQU8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2560,8 +2472,8 @@
           {
             "channel_name": "DAZN1 (DE)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=673f06fa8727e2c89ea3ee4020890eed%2Findex.m3u8&e=1796594838&sig=-Do1EMiBwiT79H1C4t3a3VEe6pkViHGPkwWNIV7dAvI",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=673f06fa8727e2c89ea3ee4020890eed%2Findex.m3u8&e=1796594838&sig=-Do1EMiBwiT79H1C4t3a3VEe6pkViHGPkwWNIV7dAvI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=673f06fa8727e2c89ea3ee4020890eed%2Findex.m3u8&e=1796595435&sig=JCJquM7xvVOxSP9HGRltnh1RowF70OnUyi8YWGVlNjo",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=673f06fa8727e2c89ea3ee4020890eed%2Findex.m3u8&e=1796595435&sig=JCJquM7xvVOxSP9HGRltnh1RowF70OnUyi8YWGVlNjo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2598,8 +2510,8 @@
           {
             "channel_name": "TNT Sports 4 (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796594835&sig=YqpkrYLp4uu8adjEaFpYPW_hA3T1rl0SRfvG8s2E1vc",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796594835&sig=YqpkrYLp4uu8adjEaFpYPW_hA3T1rl0SRfvG8s2E1vc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796595435&sig=mWIvjHd0y0PgQrB7ak1CSevkNWa92VxnX-GgPdcNwv8",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796595435&sig=mWIvjHd0y0PgQrB7ak1CSevkNWa92VxnX-GgPdcNwv8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2610,8 +2522,8 @@
           {
             "channel_name": "Amazon Prime Video (DE)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=7bb9c8db145ddbf8b75a8f98223221b4%2Findex.m3u8&e=1796594838&sig=Zd7kCJoMVDJbqr_oGPbcHBUSiudu3Q2Syd68OlXJtgc",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=7bb9c8db145ddbf8b75a8f98223221b4%2Findex.m3u8&e=1796594838&sig=Zd7kCJoMVDJbqr_oGPbcHBUSiudu3Q2Syd68OlXJtgc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=7bb9c8db145ddbf8b75a8f98223221b4%2Findex.m3u8&e=1796595435&sig=s6Gf5RPB1ndhK8qXJD9Z25g6ZPeAWWyVuMX14Sukgms",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=7bb9c8db145ddbf8b75a8f98223221b4%2Findex.m3u8&e=1796595435&sig=s6Gf5RPB1ndhK8qXJD9Z25g6ZPeAWWyVuMX14Sukgms|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2648,8 +2560,8 @@
           {
             "channel_name": "TNT Sports 5 (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796594837&sig=T4pl3a6aOd8oKnLJAdbP4C-V-1Aa7QZI4_TzbpR0HC0",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796594837&sig=T4pl3a6aOd8oKnLJAdbP4C-V-1Aa7QZI4_TzbpR0HC0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796595433&sig=fpCczXxXZuc2xewSmIkxcV1a_XpDM3cfYuhFWP8brHM",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796595433&sig=fpCczXxXZuc2xewSmIkxcV1a_XpDM3cfYuhFWP8brHM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2660,8 +2572,8 @@
           {
             "channel_name": "CBS Sport Network (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=634a1c2817f51944e01c462d32db815f%2Findex.m3u8&e=1796594835&sig=edIgKPLngw6Vq2TjvtJvYJDzt1Ppp6kBPaZBPeAiO6M",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=634a1c2817f51944e01c462d32db815f%2Findex.m3u8&e=1796594835&sig=edIgKPLngw6Vq2TjvtJvYJDzt1Ppp6kBPaZBPeAiO6M|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=634a1c2817f51944e01c462d32db815f%2Findex.m3u8&e=1796595434&sig=yNkxv4aSa04Ve8DT6ohMm7dbFD4oUoHDITOSP3Lgcus",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=634a1c2817f51944e01c462d32db815f%2Findex.m3u8&e=1796595434&sig=yNkxv4aSa04Ve8DT6ohMm7dbFD4oUoHDITOSP3Lgcus|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2698,8 +2610,8 @@
           {
             "channel_name": "Paramount+ (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=01dcaf29f853f0ca15226bbdb28b5e82%2Findex.m3u8&e=1796594835&sig=AnQGJGbd1t_kTm7i62UI0l4_nJxZLTuNfgqUh0xhVto",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=01dcaf29f853f0ca15226bbdb28b5e82%2Findex.m3u8&e=1796594835&sig=AnQGJGbd1t_kTm7i62UI0l4_nJxZLTuNfgqUh0xhVto|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=01dcaf29f853f0ca15226bbdb28b5e82%2Findex.m3u8&e=1796595436&sig=uJoXk686Zg1ZcslObsssEviaZm9krKX5_v2DSNNhKQI",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=01dcaf29f853f0ca15226bbdb28b5e82%2Findex.m3u8&e=1796595436&sig=uJoXk686Zg1ZcslObsssEviaZm9krKX5_v2DSNNhKQI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2736,8 +2648,8 @@
           {
             "channel_name": "Paramount+ (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1796594837&sig=wshy5i8niEfh8wtejyHS8VbZN4bgJT8qefzZJRI1UpE",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1796594837&sig=wshy5i8niEfh8wtejyHS8VbZN4bgJT8qefzZJRI1UpE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1796595434&sig=-oWLys1Nd15nvRacBG-0bt3bkVHidGC0IVu2VqL1AkA",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1796595434&sig=-oWLys1Nd15nvRacBG-0bt3bkVHidGC0IVu2VqL1AkA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2748,8 +2660,8 @@
           {
             "channel_name": "TUDN (ES)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=f7f64d8fee34a109d4926c9fedc01dec%2Findex.m3u8&e=1796594836&sig=0cP94EDIgmQCny3OzH3B9vhzsBDcFsDAW97a31MG6JU",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f7f64d8fee34a109d4926c9fedc01dec%2Findex.m3u8&e=1796594836&sig=0cP94EDIgmQCny3OzH3B9vhzsBDcFsDAW97a31MG6JU|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=f7f64d8fee34a109d4926c9fedc01dec%2Findex.m3u8&e=1796595433&sig=37TIAm5bXhZnmcUKb-ptZfLemRTYnaRkt4ShnWjQbP8",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f7f64d8fee34a109d4926c9fedc01dec%2Findex.m3u8&e=1796595433&sig=37TIAm5bXhZnmcUKb-ptZfLemRTYnaRkt4ShnWjQbP8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2786,8 +2698,8 @@
           {
             "channel_name": "MagentaSport 2 (GR)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=cd4962547983ab23301e69d3f049cb52%2Findex.m3u8&e=1796594836&sig=yf5xqW_ec-frvFt86jpn0m5Ck0dttc55TBy81ST8BUY",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=cd4962547983ab23301e69d3f049cb52%2Findex.m3u8&e=1796594836&sig=yf5xqW_ec-frvFt86jpn0m5Ck0dttc55TBy81ST8BUY|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=cd4962547983ab23301e69d3f049cb52%2Findex.m3u8&e=1796595435&sig=WZ9v4D-qaV1tQOQrZ4IR4lPI6du8KSENifiH6H_mL38",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=cd4962547983ab23301e69d3f049cb52%2Findex.m3u8&e=1796595435&sig=WZ9v4D-qaV1tQOQrZ4IR4lPI6du8KSENifiH6H_mL38|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2824,8 +2736,8 @@
           {
             "channel_name": "Sky Sports+ (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=eed330e6c07b8be08b20dbccdba8d599%2Findex.m3u8&e=1796594838&sig=2u8-pozytYjs5rKVLt-PnKlAHZDCChNGmhORfNM4vIw",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=eed330e6c07b8be08b20dbccdba8d599%2Findex.m3u8&e=1796594838&sig=2u8-pozytYjs5rKVLt-PnKlAHZDCChNGmhORfNM4vIw|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=eed330e6c07b8be08b20dbccdba8d599%2Findex.m3u8&e=1796595434&sig=cRABeXxFeOmaZ7L2evXoB9p0z1TJ2nEpuOFyIkFgiYk",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=eed330e6c07b8be08b20dbccdba8d599%2Findex.m3u8&e=1796595434&sig=cRABeXxFeOmaZ7L2evXoB9p0z1TJ2nEpuOFyIkFgiYk|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2862,8 +2774,730 @@
           {
             "channel_name": "Sky Sports Football (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=d2cf4a545b7a79d529e7139a668540f7%2Findex.m3u8&e=1796594836&sig=Y4TYZ6qIm6_UY7pCxPYq71hFCh3UmftkBlSuzeSrCVk",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=d2cf4a545b7a79d529e7139a668540f7%2Findex.m3u8&e=1796594836&sig=Y4TYZ6qIm6_UY7pCxPYq71hFCh3UmftkBlSuzeSrCVk|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=d2cf4a545b7a79d529e7139a668540f7%2Findex.m3u8&e=1796595436&sig=O8pEcth5ILtNcKb5NiYsqnt8_J-sZDJsmn2Ted8zERs",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=d2cf4a545b7a79d529e7139a668540f7%2Findex.m3u8&e=1796595436&sig=O8pEcth5ILtNcKb5NiYsqnt8_J-sZDJsmn2Ted8zERs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Boston Celtics vs Atlanta Hawks",
+        "sport": "Basketball",
+        "sub_category": "NBA",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "nba-basketball-boston-celtics-atlanta-hawks-2026-12-09-02-00",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 06:00:00 AM",
+          "end_time_bst": "Dec 09, 2026, 09:00:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Boston Celtics",
+            "flag": "https://i.ibb.co.com/rGQtdmkG/Basketball.jpg"
+          },
+          "team_b": {
+            "name": "Atlanta Hawks",
+            "flag": "https://i.ibb.co.com/rGQtdmkG/Basketball.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/rGQtdmkG/Basketball.jpg",
+        "channels": [
+          {
+            "channel_name": "Prime Video (US)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796595435&sig=m5QYVgdV7RPR4o2s_c_0AavC1jnnb9Kw-oEEEoWRkG0",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796595435&sig=m5QYVgdV7RPR4o2s_c_0AavC1jnnb9Kw-oEEEoWRkG0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Vegas Golden Knights vs Montreal Canadiens",
+        "sport": "Hockey",
+        "sub_category": "NHL",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "nhl-hockey-vegas-golden-knights-montreal-canadiens-2026-12-09-02-00",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 06:00:00 AM",
+          "end_time_bst": "Dec 09, 2026, 09:00:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Vegas Golden Knights",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "Montreal Canadiens",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Sportsnet+ (CA)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=75711b4c58321ffe37e598d58e779e2b%2Findex.m3u8&e=1796595434&sig=5a17Vae1njqjirUqL6vH6a0kneOLhwVEiT7PPDSbUdg",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=75711b4c58321ffe37e598d58e779e2b%2Findex.m3u8&e=1796595434&sig=5a17Vae1njqjirUqL6vH6a0kneOLhwVEiT7PPDSbUdg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Anaheim Ducks vs Ottawa Senators",
+        "sport": "Hockey",
+        "sub_category": "NHL",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "nhl-hockey-anaheim-ducks-ottawa-senators-2026-12-09-02-00",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 06:00:00 AM",
+          "end_time_bst": "Dec 09, 2026, 09:00:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Anaheim Ducks",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "Ottawa Senators",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Sportsnet+ (CA)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=5825d9248e99dddf41b59f26c2e66424%2Findex.m3u8&e=1796595436&sig=w_1o7jjI0AwZtTryNZFJyJlkL3Cv_5MAGoGBYvomAfk",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=5825d9248e99dddf41b59f26c2e66424%2Findex.m3u8&e=1796595436&sig=w_1o7jjI0AwZtTryNZFJyJlkL3Cv_5MAGoGBYvomAfk|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Boston Bruins vs Florida Panthers",
+        "sport": "Hockey",
+        "sub_category": "NHL",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "nhl-hockey-boston-bruins-florida-panthers-2026-12-09-02-00",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 06:00:00 AM",
+          "end_time_bst": "Dec 09, 2026, 09:00:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Boston Bruins",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "Florida Panthers",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Sportsnet+ (CA)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=f6a214cf886d35a5591087d6a8ca8d58%2Findex.m3u8&e=1796595433&sig=Xncd_6o5Lk9Af6aLLsoKVAbPmd7AJAYx0pQ8s0wsTrg",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f6a214cf886d35a5591087d6a8ca8d58%2Findex.m3u8&e=1796595433&sig=Xncd_6o5Lk9Af6aLLsoKVAbPmd7AJAYx0pQ8s0wsTrg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "New York Rangers vs Carolina Hurricanes",
+        "sport": "Hockey",
+        "sub_category": "NHL",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "nhl-hockey-new-york-rangers-carolina-hurricanes-2026-12-09-02-00",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 06:00:00 AM",
+          "end_time_bst": "Dec 09, 2026, 09:00:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "New York Rangers",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "Carolina Hurricanes",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Sportsnet+ (CA)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=7b145bbd4bf206f377e4cb4a72e4ab03%2Findex.m3u8&e=1796595434&sig=OrdIGb9gedutWrR_8bVETKX5SCbVjerUhVV3kALZm9M",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=7b145bbd4bf206f377e4cb4a72e4ab03%2Findex.m3u8&e=1796595434&sig=OrdIGb9gedutWrR_8bVETKX5SCbVjerUhVV3kALZm9M|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Philadelphia Flyers vs Winnipeg Jets",
+        "sport": "Hockey",
+        "sub_category": "NHL",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "nhl-hockey-philadelphia-flyers-winnipeg-jets-2026-12-09-02-00",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 06:00:00 AM",
+          "end_time_bst": "Dec 09, 2026, 09:00:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Philadelphia Flyers",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "Winnipeg Jets",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Sportsnet+ (CA)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=ab65a2596ab462ff14bdfd6ee1055085%2Findex.m3u8&e=1796595433&sig=sGQ7d0uHIGCJg-zur_3p9sH7fziuU1s-ZFdJxf5Lfwg",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=ab65a2596ab462ff14bdfd6ee1055085%2Findex.m3u8&e=1796595433&sig=sGQ7d0uHIGCJg-zur_3p9sH7fziuU1s-ZFdJxf5Lfwg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Chicago Blackhawks vs Pittsburgh Penguins",
+        "sport": "Hockey",
+        "sub_category": "NHL",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "nhl-hockey-chicago-blackhawks-pittsburgh-penguins-2026-12-09-02-30",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 06:30:00 AM",
+          "end_time_bst": "Dec 09, 2026, 09:30:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Chicago Blackhawks",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "Pittsburgh Penguins",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Sportsnet+ (CA)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=3ce16cae309ca17fb913e24603663305%2Findex.m3u8&e=1796595433&sig=AG-xUZC7TWPY_TgRzXu0YO78Sy9tR1a1sjwlThoPOek",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=3ce16cae309ca17fb913e24603663305%2Findex.m3u8&e=1796595433&sig=AG-xUZC7TWPY_TgRzXu0YO78Sy9tR1a1sjwlThoPOek|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Colorado Avalanche vs St. Louis Blues",
+        "sport": "Hockey",
+        "sub_category": "NHL",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "nhl-hockey-colorado-avalanche-st-louis-blues-2026-12-09-03-00",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 07:00:00 AM",
+          "end_time_bst": "Dec 09, 2026, 10:00:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Colorado Avalanche",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "St. Louis Blues",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Sportsnet+ (CA)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=eed330e6c07b8be08b20dbccdba8d599%2Findex.m3u8&e=1796595434&sig=cRABeXxFeOmaZ7L2evXoB9p0z1TJ2nEpuOFyIkFgiYk",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=eed330e6c07b8be08b20dbccdba8d599%2Findex.m3u8&e=1796595434&sig=cRABeXxFeOmaZ7L2evXoB9p0z1TJ2nEpuOFyIkFgiYk|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Nashville Predators vs Calgary Flames",
+        "sport": "Hockey",
+        "sub_category": "NHL",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "nhl-hockey-nashville-predators-calgary-flames-2026-12-09-03-00",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 07:00:00 AM",
+          "end_time_bst": "Dec 09, 2026, 10:00:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Nashville Predators",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "Calgary Flames",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Sportsnet+ (CA)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=d2cf4a545b7a79d529e7139a668540f7%2Findex.m3u8&e=1796595436&sig=O8pEcth5ILtNcKb5NiYsqnt8_J-sZDJsmn2Ted8zERs",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=d2cf4a545b7a79d529e7139a668540f7%2Findex.m3u8&e=1796595436&sig=O8pEcth5ILtNcKb5NiYsqnt8_J-sZDJsmn2Ted8zERs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Edmonton Oilers vs Minnesota Wild",
+        "sport": "Hockey",
+        "sub_category": "NHL",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "nhl-hockey-edmonton-oilers-minnesota-wild-2026-12-09-03-00",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 07:00:00 AM",
+          "end_time_bst": "Dec 09, 2026, 10:00:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Edmonton Oilers",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "Minnesota Wild",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Sportsnet+ (CA)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=5f58ccc896c81d5fefdf94d70070c622%2Findex.m3u8&e=1796595433&sig=0ZzLfRHYhTVcmq7zrFTjRxLW8c2-177QJJzJZSREaYE",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=5f58ccc896c81d5fefdf94d70070c622%2Findex.m3u8&e=1796595433&sig=0ZzLfRHYhTVcmq7zrFTjRxLW8c2-177QJJzJZSREaYE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "San Antonio Spurs vs Memphis Grizzlies",
+        "sport": "Basketball",
+        "sub_category": "NBA",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "nba-basketball-san-antonio-spurs-memphis-grizzlies-2026-12-09-04-30",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 08:30:00 AM",
+          "end_time_bst": "Dec 09, 2026, 11:30:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "San Antonio Spurs",
+            "flag": "https://i.ibb.co.com/rGQtdmkG/Basketball.jpg"
+          },
+          "team_b": {
+            "name": "Memphis Grizzlies",
+            "flag": "https://i.ibb.co.com/rGQtdmkG/Basketball.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/rGQtdmkG/Basketball.jpg",
+        "channels": [
+          {
+            "channel_name": "Prime Video (US)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796595434&sig=zNGcJdjYviLN9vpMsBXj2I_k9984wYWKF27_p0GPQU8",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796595434&sig=zNGcJdjYviLN9vpMsBXj2I_k9984wYWKF27_p0GPQU8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Seattle Kraken vs San Jose Sharks",
+        "sport": "Hockey",
+        "sub_category": "NHL",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "nhl-hockey-seattle-kraken-san-jose-sharks-2026-12-09-05-00",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 09:00:00 AM",
+          "end_time_bst": "Dec 09, 2026, 12:00:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Seattle Kraken",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "San Jose Sharks",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Sportsnet+ (CA)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=489eac40c009279a37f4adf6e28d8efb%2Findex.m3u8&e=1796595433&sig=kJlNm7LoM5Wl8iJftCs3RDjdx6m7jLytjDG_ylL91cg",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=489eac40c009279a37f4adf6e28d8efb%2Findex.m3u8&e=1796595433&sig=kJlNm7LoM5Wl8iJftCs3RDjdx6m7jLytjDG_ylL91cg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Assat vs Kookoo",
+        "sport": "Hockey",
+        "sub_category": "Finland Liiga",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "finland-liiga-hockey-assat-kookoo-2026-12-09-18-30",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 10:30:00 PM",
+          "end_time_bst": "Dec 10, 2026, 01:30:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Assat",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "Kookoo",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Liiga TV (FI)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=f95837b960746ac94cf68110411e25c4%2Findex.m3u8&e=1796595433&sig=Sw2hPSiZzT30NqWdm14vPGfl_fsMgszmgtuklhN8M14",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f95837b960746ac94cf68110411e25c4%2Findex.m3u8&e=1796595433&sig=Sw2hPSiZzT30NqWdm14vPGfl_fsMgszmgtuklhN8M14|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Jukurit vs HIFK",
+        "sport": "Hockey",
+        "sub_category": "Finland Liiga",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "finland-liiga-hockey-jukurit-hifk-2026-12-09-18-30",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 10:30:00 PM",
+          "end_time_bst": "Dec 10, 2026, 01:30:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Jukurit",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "HIFK",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Liiga TV (FI)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=3cd25b0b3db256d838549b42bc24f198%2Findex.m3u8&e=1796595436&sig=4oW4LySoBH-oqFlcrqsF0tUEejWHhRq-qre5pLfndPE",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=3cd25b0b3db256d838549b42bc24f198%2Findex.m3u8&e=1796595436&sig=4oW4LySoBH-oqFlcrqsF0tUEejWHhRq-qre5pLfndPE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Jokerit vs Karpat",
+        "sport": "Hockey",
+        "sub_category": "Finland Liiga",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "finland-liiga-hockey-jokerit-karpat-2026-12-09-18-30",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 10:30:00 PM",
+          "end_time_bst": "Dec 10, 2026, 01:30:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Jokerit",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "Karpat",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "MTV Urheilu 3 (FI)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=1a4a7f37a94c2ef783e343d07e6aae27%2Findex.m3u8&e=1796595434&sig=HR4Lg2UTerK-QBRaQ6jusOnXcyiv3o6TKO9f0vMRbhc",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1a4a7f37a94c2ef783e343d07e6aae27%2Findex.m3u8&e=1796595434&sig=HR4Lg2UTerK-QBRaQ6jusOnXcyiv3o6TKO9f0vMRbhc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "KalPa vs TPS",
+        "sport": "Hockey",
+        "sub_category": "Finland Liiga",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "finland-liiga-hockey-kalpa-tps-2026-12-09-18-30",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 10:30:00 PM",
+          "end_time_bst": "Dec 10, 2026, 01:30:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "KalPa",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "TPS",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Liiga TV (FI)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=c3dd1269c019240017cdedf5304b4bc9%2Findex.m3u8&e=1796595435&sig=Dy04sUTnF8Skbb3Jv8y-bYVI0-DZ4fPXo-3BX7eFkGw",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=c3dd1269c019240017cdedf5304b4bc9%2Findex.m3u8&e=1796595435&sig=Dy04sUTnF8Skbb3Jv8y-bYVI0-DZ4fPXo-3BX7eFkGw|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Kiekko Espoo vs HPK",
+        "sport": "Hockey",
+        "sub_category": "Finland Liiga",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "finland-liiga-hockey-kiekko-espoo-hpk-2026-12-09-18-30",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 10:30:00 PM",
+          "end_time_bst": "Dec 10, 2026, 01:30:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Kiekko Espoo",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "HPK",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Liiga TV (FI)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=7faf6ed9907322b14e1083802ecf7740%2Findex.m3u8&e=1796595435&sig=LITD7_88nObMwX0T0aNeedYsnuhamQRsSoKUze7d_mw",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=7faf6ed9907322b14e1083802ecf7740%2Findex.m3u8&e=1796595435&sig=LITD7_88nObMwX0T0aNeedYsnuhamQRsSoKUze7d_mw|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Pelicans vs Ilves",
+        "sport": "Hockey",
+        "sub_category": "Finland Liiga",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "finland-liiga-hockey-pelicans-ilves-2026-12-09-18-30",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 10:30:00 PM",
+          "end_time_bst": "Dec 10, 2026, 01:30:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Pelicans",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "Ilves",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Liiga TV (FI)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=114f7b609f39c0489e4ca692658244fb%2Findex.m3u8&e=1796595434&sig=diRT2KJ60NELidqvi57kXDcSL0K51hd9kQa1kKaUPGA",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=114f7b609f39c0489e4ca692658244fb%2Findex.m3u8&e=1796595434&sig=diRT2KJ60NELidqvi57kXDcSL0K51hd9kQa1kKaUPGA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Palmeiras vs Toluca",
+        "sport": "Football",
+        "sub_category": "FIFA Intercontinental Cup",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "fifa-intercontinental-cup-football-palmeiras-toluca-2026-12-09-19-00",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 09, 2026, 11:00:00 PM",
+          "end_time_bst": "Dec 10, 2026, 01:00:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Palmeiras",
+            "flag": "https://i.ibb.co.com/JwDc9ckh/Football.png"
+          },
+          "team_b": {
+            "name": "Toluca",
+            "flag": "https://i.ibb.co.com/JwDc9ckh/Football.png"
+          }
+        },
+        "logo": "https://i.ibb.co.com/JwDc9ckh/Football.png",
+        "channels": [
+          {
+            "channel_name": "beIN Sports (US)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=5f58ccc896c81d5fefdf94d70070c622%2Findex.m3u8&e=1796595433&sig=0ZzLfRHYhTVcmq7zrFTjRxLW8c2-177QJJzJZSREaYE",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=5f58ccc896c81d5fefdf94d70070c622%2Findex.m3u8&e=1796595433&sig=0ZzLfRHYhTVcmq7zrFTjRxLW8c2-177QJJzJZSREaYE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2900,8 +3534,20 @@
           {
             "channel_name": "TNT Sports 3 (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=efcf0daf38c7d00d886c3002cea356e1%2Findex.m3u8&e=1796594837&sig=lq_jKNb5u5NhbCNDRX26QYEe6cQjgqNd0MC6FXWHjMs",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=efcf0daf38c7d00d886c3002cea356e1%2Findex.m3u8&e=1796594837&sig=lq_jKNb5u5NhbCNDRX26QYEe6cQjgqNd0MC6FXWHjMs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=efcf0daf38c7d00d886c3002cea356e1%2Findex.m3u8&e=1796595434&sig=VUzTkO5EYeyonrfLWKlASEUa55AvxyZfEL35kucOX5A",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=efcf0daf38c7d00d886c3002cea356e1%2Findex.m3u8&e=1796595434&sig=VUzTkO5EYeyonrfLWKlASEUa55AvxyZfEL35kucOX5A|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          },
+          {
+            "channel_name": "TUDN (ES)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=f7f64d8fee34a109d4926c9fedc01dec%2Findex.m3u8&e=1796595433&sig=37TIAm5bXhZnmcUKb-ptZfLemRTYnaRkt4ShnWjQbP8",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f7f64d8fee34a109d4926c9fedc01dec%2Findex.m3u8&e=1796595433&sig=37TIAm5bXhZnmcUKb-ptZfLemRTYnaRkt4ShnWjQbP8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2938,8 +3584,312 @@
           {
             "channel_name": "Paramount+ (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1796594837&sig=wshy5i8niEfh8wtejyHS8VbZN4bgJT8qefzZJRI1UpE",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1796594837&sig=wshy5i8niEfh8wtejyHS8VbZN4bgJT8qefzZJRI1UpE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1796595434&sig=-oWLys1Nd15nvRacBG-0bt3bkVHidGC0IVu2VqL1AkA",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1796595434&sig=-oWLys1Nd15nvRacBG-0bt3bkVHidGC0IVu2VqL1AkA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Sodertalje SK vs Kalmar HC",
+        "sport": "Hockey",
+        "sub_category": "Sweden Hockeyallsvenskan",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "sweden-hockeyallsvenskan-hockey-sodertalje-sk-kalmar-hc-2026-12-09-20-00",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 10, 2026, 12:00:00 AM",
+          "end_time_bst": "Dec 10, 2026, 03:00:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Sodertalje SK",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "Kalmar HC",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "TV4 Sport Live 2 (SE)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=2ae8e5cf5abbaf50c533cdc6dbc7bba1%2Findex.m3u8&e=1796595435&sig=dcKhBiNNiVhkS0JhnpwZyK39LBkhvvfUFTbNKFUptVg",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=2ae8e5cf5abbaf50c533cdc6dbc7bba1%2Findex.m3u8&e=1796595435&sig=dcKhBiNNiVhkS0JhnpwZyK39LBkhvvfUFTbNKFUptVg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Almtuna IS vs IK Oskarshamn",
+        "sport": "Hockey",
+        "sub_category": "Sweden Hockeyallsvenskan",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "sweden-hockeyallsvenskan-hockey-almtuna-is-ik-oskarshamn-2026-12-09-20-00",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 10, 2026, 12:00:00 AM",
+          "end_time_bst": "Dec 10, 2026, 03:00:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Almtuna IS",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "IK Oskarshamn",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "TV4 Sport Live 3 (SE)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=8d65b265d6acbfb47733821ee20bf170%2Findex.m3u8&e=1796595436&sig=4DQK7mqQPTacfibZmmTDbUqRq2Ql0SP7Xcbj5ztHGZU",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=8d65b265d6acbfb47733821ee20bf170%2Findex.m3u8&e=1796595436&sig=4DQK7mqQPTacfibZmmTDbUqRq2Ql0SP7Xcbj5ztHGZU|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Mora IK vs AIK",
+        "sport": "Hockey",
+        "sub_category": "Sweden Hockeyallsvenskan",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "sweden-hockeyallsvenskan-hockey-mora-ik-aik-2026-12-09-20-00",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 10, 2026, 12:00:00 AM",
+          "end_time_bst": "Dec 10, 2026, 03:00:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Mora IK",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "AIK",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "TV4 Hockey (SE)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=98a19680cec78145d8ac25178dd87ff7%2Findex.m3u8&e=1796595434&sig=EQa7mHEMZMB6LOWyIYL6SXT_Gi-NwwqH7qpYsJyBpuE",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=98a19680cec78145d8ac25178dd87ff7%2Findex.m3u8&e=1796595434&sig=EQa7mHEMZMB6LOWyIYL6SXT_Gi-NwwqH7qpYsJyBpuE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Vasteras IK vs BIK Karlskoga",
+        "sport": "Hockey",
+        "sub_category": "Sweden Hockeyallsvenskan",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "sweden-hockeyallsvenskan-hockey-vasteras-ik-bik-karlskoga-2026-12-09-20-00",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 10, 2026, 12:00:00 AM",
+          "end_time_bst": "Dec 10, 2026, 03:00:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Vasteras IK",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "BIK Karlskoga",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "TV4 Sportkanalen (SE)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=967ad451871741a480fac9595c942e5c%2Findex.m3u8&e=1796595434&sig=eHMN0DPvtGFNpq5DhqEye6u_IQGRU_WBzNgAtVYPWKA",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=967ad451871741a480fac9595c942e5c%2Findex.m3u8&e=1796595434&sig=eHMN0DPvtGFNpq5DhqEye6u_IQGRU_WBzNgAtVYPWKA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Adler Mannheim vs EHC Red Bull Munchen",
+        "sport": "Hockey",
+        "sub_category": "Germany DEL",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "germany-del-hockey-adler-mannheim-ehc-red-bull-munchen-2026-12-09-20-30",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 10, 2026, 12:30:00 AM",
+          "end_time_bst": "Dec 10, 2026, 03:30:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Adler Mannheim",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "EHC Red Bull Munchen",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Magenta Sport (DE)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=7bb9c8db145ddbf8b75a8f98223221b4%2Findex.m3u8&e=1796595435&sig=s6Gf5RPB1ndhK8qXJD9Z25g6ZPeAWWyVuMX14Sukgms",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=7bb9c8db145ddbf8b75a8f98223221b4%2Findex.m3u8&e=1796595435&sig=s6Gf5RPB1ndhK8qXJD9Z25g6ZPeAWWyVuMX14Sukgms|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Eisbaren Berlin vs Iserlohn Roosters",
+        "sport": "Hockey",
+        "sub_category": "Germany DEL",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "germany-del-hockey-eisbaren-berlin-iserlohn-roosters-2026-12-09-20-30",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 10, 2026, 12:30:00 AM",
+          "end_time_bst": "Dec 10, 2026, 03:30:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Eisbaren Berlin",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "Iserlohn Roosters",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Magenta Sport (DE)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=e0fb624f5ff1cdd17251c43b5487e6f4%2Findex.m3u8&e=1796595435&sig=8Gh1rvHmVD0s5Q07yb4Si5lCKSXEAskstZPuYAwx_vQ",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=e0fb624f5ff1cdd17251c43b5487e6f4%2Findex.m3u8&e=1796595435&sig=8Gh1rvHmVD0s5Q07yb4Si5lCKSXEAskstZPuYAwx_vQ|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Lowen Frankfurt vs Augsburger Panther",
+        "sport": "Hockey",
+        "sub_category": "Germany DEL",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "germany-del-hockey-lowen-frankfurt-augsburger-panther-2026-12-09-20-30",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 10, 2026, 12:30:00 AM",
+          "end_time_bst": "Dec 10, 2026, 03:30:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Lowen Frankfurt",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          },
+          "team_b": {
+            "name": "Augsburger Panther",
+            "flag": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg"
+          }
+        },
+        "logo": "https://i.ibb.co.com/d0TKNFrY/Hockey.jpg",
+        "channels": [
+          {
+            "channel_name": "Magenta Sport (DE)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=7437dc59183bb16ebc475580c4cee076%2Findex.m3u8&e=1796595433&sig=5ltwZzsfdDRbEdYdkEIyNYRZzeFV9JkjGi45msCKgfY",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=7437dc59183bb16ebc475580c4cee076%2Findex.m3u8&e=1796595433&sig=5ltwZzsfdDRbEdYdkEIyNYRZzeFV9JkjGi45msCKgfY|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "https://matchli.st/",
+              "Origin": "https://matchli.st"
+            },
+            "drm_key": null
+          }
+        ]
+      },
+      {
+        "title": "Rayo Vallecano vs Deportivo Alaves",
+        "sport": "Football",
+        "sub_category": "Spain La Liga",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "spain-la-liga-football-rayo-vallecano-deportivo-alaves-2026-12-09-21-00",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 10, 2026, 01:00:00 AM",
+          "end_time_bst": "Dec 10, 2026, 03:00:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Rayo Vallecano",
+            "flag": "https://i.ibb.co.com/JwDc9ckh/Football.png"
+          },
+          "team_b": {
+            "name": "Deportivo Alaves",
+            "flag": "https://i.ibb.co.com/JwDc9ckh/Football.png"
+          }
+        },
+        "logo": "https://i.ibb.co.com/JwDc9ckh/Football.png",
+        "channels": [
+          {
+            "channel_name": "ESPN Deportes (ES)",
+            "stream_type": "HLS",
+            "url": "https://hls.lshls.st/secure_hls.php?path=9aba7a810e47b32163183d4d9e92840f%2Findex.m3u8&e=1796595434&sig=TTeyDU-XL20vrJf7eICqK_Ns_FUiVONmoFMzOvhVvUk",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9aba7a810e47b32163183d4d9e92840f%2Findex.m3u8&e=1796595434&sig=TTeyDU-XL20vrJf7eICqK_Ns_FUiVONmoFMzOvhVvUk|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -2976,8 +3926,8 @@
           {
             "channel_name": "Sky Sports+ (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=75711b4c58321ffe37e598d58e779e2b%2Findex.m3u8&e=1796594836&sig=_YDFTQXJ7chQxmRL5sR-0FhUrDRLSE2oYtiDr5VPph0",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=75711b4c58321ffe37e598d58e779e2b%2Findex.m3u8&e=1796594836&sig=_YDFTQXJ7chQxmRL5sR-0FhUrDRLSE2oYtiDr5VPph0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=75711b4c58321ffe37e598d58e779e2b%2Findex.m3u8&e=1796595434&sig=5a17Vae1njqjirUqL6vH6a0kneOLhwVEiT7PPDSbUdg",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=75711b4c58321ffe37e598d58e779e2b%2Findex.m3u8&e=1796595434&sig=5a17Vae1njqjirUqL6vH6a0kneOLhwVEiT7PPDSbUdg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -3014,8 +3964,8 @@
           {
             "channel_name": "Sky Sports+ (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=5825d9248e99dddf41b59f26c2e66424%2Findex.m3u8&e=1796594836&sig=CLGN6vc-XOOUKGfxTdaEkjVoQC0SkJvBLISE-b15esM",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=5825d9248e99dddf41b59f26c2e66424%2Findex.m3u8&e=1796594836&sig=CLGN6vc-XOOUKGfxTdaEkjVoQC0SkJvBLISE-b15esM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=5825d9248e99dddf41b59f26c2e66424%2Findex.m3u8&e=1796595436&sig=w_1o7jjI0AwZtTryNZFJyJlkL3Cv_5MAGoGBYvomAfk",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=5825d9248e99dddf41b59f26c2e66424%2Findex.m3u8&e=1796595436&sig=w_1o7jjI0AwZtTryNZFJyJlkL3Cv_5MAGoGBYvomAfk|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -3052,8 +4002,8 @@
           {
             "channel_name": "Sky Sports+ (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=f6a214cf886d35a5591087d6a8ca8d58%2Findex.m3u8&e=1796594838&sig=9PvlgdBKKZWHhrzineMa8ev6J--1GkuI8q27xjxS-kM",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f6a214cf886d35a5591087d6a8ca8d58%2Findex.m3u8&e=1796594838&sig=9PvlgdBKKZWHhrzineMa8ev6J--1GkuI8q27xjxS-kM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=f6a214cf886d35a5591087d6a8ca8d58%2Findex.m3u8&e=1796595433&sig=Xncd_6o5Lk9Af6aLLsoKVAbPmd7AJAYx0pQ8s0wsTrg",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f6a214cf886d35a5591087d6a8ca8d58%2Findex.m3u8&e=1796595433&sig=Xncd_6o5Lk9Af6aLLsoKVAbPmd7AJAYx0pQ8s0wsTrg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -3090,8 +4040,8 @@
           {
             "channel_name": "TNT Sports 1 (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796594837&sig=G7o-XwdP9epXqVuTpZ9vYVw90NrHr1IkUlKkDZVHmZM",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796594837&sig=G7o-XwdP9epXqVuTpZ9vYVw90NrHr1IkUlKkDZVHmZM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796595435&sig=m5QYVgdV7RPR4o2s_c_0AavC1jnnb9Kw-oEEEoWRkG0",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9ae3de4b40a6ecfdd03fc90be82c4535%2Findex.m3u8&e=1796595435&sig=m5QYVgdV7RPR4o2s_c_0AavC1jnnb9Kw-oEEEoWRkG0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -3102,8 +4052,8 @@
           {
             "channel_name": "M+ Liga de Campeones (ES)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=9b49004040ccf64adf108ab4e17a68a6%2Findex.m3u8&e=1796594836&sig=0O_zz9Drfc8Gjuw_qy7zJvls-Mk8HsjGnQtjPV_5vvI",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9b49004040ccf64adf108ab4e17a68a6%2Findex.m3u8&e=1796594836&sig=0O_zz9Drfc8Gjuw_qy7zJvls-Mk8HsjGnQtjPV_5vvI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=9b49004040ccf64adf108ab4e17a68a6%2Findex.m3u8&e=1796595435&sig=A6S8vPDXTj55ijoobNt64V-QXlaGFfWGEglY5829VyI",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=9b49004040ccf64adf108ab4e17a68a6%2Findex.m3u8&e=1796595435&sig=A6S8vPDXTj55ijoobNt64V-QXlaGFfWGEglY5829VyI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -3140,8 +4090,8 @@
           {
             "channel_name": "TNT Sports 2 (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796594836&sig=4y5OEdpgyO5gdp5wc-6E5eht8RadYGf35oweDUMy2v0",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796594836&sig=4y5OEdpgyO5gdp5wc-6E5eht8RadYGf35oweDUMy2v0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796595434&sig=zNGcJdjYviLN9vpMsBXj2I_k9984wYWKF27_p0GPQU8",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f0e34dbfd8cd7a28da4a9cf3ad4b0fd3%2Findex.m3u8&e=1796595434&sig=zNGcJdjYviLN9vpMsBXj2I_k9984wYWKF27_p0GPQU8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -3152,8 +4102,8 @@
           {
             "channel_name": "TUDN (ES)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=f7f64d8fee34a109d4926c9fedc01dec%2Findex.m3u8&e=1796594836&sig=0cP94EDIgmQCny3OzH3B9vhzsBDcFsDAW97a31MG6JU",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f7f64d8fee34a109d4926c9fedc01dec%2Findex.m3u8&e=1796594836&sig=0cP94EDIgmQCny3OzH3B9vhzsBDcFsDAW97a31MG6JU|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=f7f64d8fee34a109d4926c9fedc01dec%2Findex.m3u8&e=1796595433&sig=37TIAm5bXhZnmcUKb-ptZfLemRTYnaRkt4ShnWjQbP8",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=f7f64d8fee34a109d4926c9fedc01dec%2Findex.m3u8&e=1796595433&sig=37TIAm5bXhZnmcUKb-ptZfLemRTYnaRkt4ShnWjQbP8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -3190,8 +4140,8 @@
           {
             "channel_name": "Sky Sports Football (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796594835&sig=YqpkrYLp4uu8adjEaFpYPW_hA3T1rl0SRfvG8s2E1vc",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796594835&sig=YqpkrYLp4uu8adjEaFpYPW_hA3T1rl0SRfvG8s2E1vc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796595435&sig=mWIvjHd0y0PgQrB7ak1CSevkNWa92VxnX-GgPdcNwv8",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=58c61f4546642149cd5f3f5b0c508dff%2Findex.m3u8&e=1796595435&sig=mWIvjHd0y0PgQrB7ak1CSevkNWa92VxnX-GgPdcNwv8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -3228,8 +4178,8 @@
           {
             "channel_name": "TNT Sports 5 (GB)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796594837&sig=T4pl3a6aOd8oKnLJAdbP4C-V-1Aa7QZI4_TzbpR0HC0",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796594837&sig=T4pl3a6aOd8oKnLJAdbP4C-V-1Aa7QZI4_TzbpR0HC0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796595433&sig=fpCczXxXZuc2xewSmIkxcV1a_XpDM3cfYuhFWP8brHM",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1796595433&sig=fpCczXxXZuc2xewSmIkxcV1a_XpDM3cfYuhFWP8brHM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -3240,8 +4190,8 @@
           {
             "channel_name": "DAZN1 (DE)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=673f06fa8727e2c89ea3ee4020890eed%2Findex.m3u8&e=1796594838&sig=-Do1EMiBwiT79H1C4t3a3VEe6pkViHGPkwWNIV7dAvI",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=673f06fa8727e2c89ea3ee4020890eed%2Findex.m3u8&e=1796594838&sig=-Do1EMiBwiT79H1C4t3a3VEe6pkViHGPkwWNIV7dAvI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=673f06fa8727e2c89ea3ee4020890eed%2Findex.m3u8&e=1796595435&sig=JCJquM7xvVOxSP9HGRltnh1RowF70OnUyi8YWGVlNjo",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=673f06fa8727e2c89ea3ee4020890eed%2Findex.m3u8&e=1796595435&sig=JCJquM7xvVOxSP9HGRltnh1RowF70OnUyi8YWGVlNjo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -3252,8 +4202,8 @@
           {
             "channel_name": "Amazon Prime Video (IT)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1796594836&sig=1UgV8JULown2LXswt8pVOKXcbxkJsZS-WnygWIjvlog",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1796594836&sig=1UgV8JULown2LXswt8pVOKXcbxkJsZS-WnygWIjvlog|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1796595433&sig=Fmau8AjM85Z0_UqvPbH20wxyjKkEaCr9XhYacn9P-f4",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=d7bb70bbe1dafb9cbec7469b899bee63%2Findex.m3u8&e=1796595433&sig=Fmau8AjM85Z0_UqvPbH20wxyjKkEaCr9XhYacn9P-f4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -3264,7 +4214,7 @@
         ]
       },
       {
-        "title": "PSV vs Atlético Madrid",
+        "title": "PSV vs Atletico Madrid",
         "sport": "Football",
         "sub_category": "Europe UEFA Champions League",
         "status": "UPCOMING",
@@ -3281,7 +4231,7 @@
             "flag": "https://i.ibb.co.com/JwDc9ckh/Football.png"
           },
           "team_b": {
-            "name": "Atlético Madrid",
+            "name": "Atletico Madrid",
             "flag": "https://i.ibb.co.com/JwDc9ckh/Football.png"
           }
         },
@@ -3290,8 +4240,8 @@
           {
             "channel_name": "Paramount+ (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=1a4e64d8dc4457909cdb26dabbadae3a%2Findex.m3u8&e=1796594837&sig=hRQmBn6vYYmcs7XUKTp1N6PMFlckyUNSaek-2RQUWNI",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1a4e64d8dc4457909cdb26dabbadae3a%2Findex.m3u8&e=1796594837&sig=hRQmBn6vYYmcs7XUKTp1N6PMFlckyUNSaek-2RQUWNI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=1a4e64d8dc4457909cdb26dabbadae3a%2Findex.m3u8&e=1796595435&sig=2tBcreCYQ05gwOjuen5LylFiwXli01FCEkjMLLPkmuw",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1a4e64d8dc4457909cdb26dabbadae3a%2Findex.m3u8&e=1796595435&sig=2tBcreCYQ05gwOjuen5LylFiwXli01FCEkjMLLPkmuw|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -3302,8 +4252,8 @@
           {
             "channel_name": "M+ Liga de Campeones 2 (ES)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=2d29dfe2b8e9f42ca732080a6981e684%2Findex.m3u8&e=1796594835&sig=iufSfOJ6F_Tu2w-LNTEnhAvs1-1oT4pPpbkdMo7hav0",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=2d29dfe2b8e9f42ca732080a6981e684%2Findex.m3u8&e=1796594835&sig=iufSfOJ6F_Tu2w-LNTEnhAvs1-1oT4pPpbkdMo7hav0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=2d29dfe2b8e9f42ca732080a6981e684%2Findex.m3u8&e=1796595436&sig=aYaQOOwb4gLbssJ7JZGnLNfxWUuPUTdGcIPjgVbz57k",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=2d29dfe2b8e9f42ca732080a6981e684%2Findex.m3u8&e=1796595436&sig=aYaQOOwb4gLbssJ7JZGnLNfxWUuPUTdGcIPjgVbz57k|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -3340,8 +4290,8 @@
           {
             "channel_name": "Paramount+ (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=1ff92290efd0ffd2e6948d5d39522456%2Findex.m3u8&e=1796594835&sig=HvohNVJKpxaBS3l3wlmZw84L9M_t1O51S87UkhESKEc",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1ff92290efd0ffd2e6948d5d39522456%2Findex.m3u8&e=1796594835&sig=HvohNVJKpxaBS3l3wlmZw84L9M_t1O51S87UkhESKEc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=1ff92290efd0ffd2e6948d5d39522456%2Findex.m3u8&e=1796595434&sig=LI8LKToEJ4PS5pR0vU0nRrm2IK-Fm0tyC6mTjEwo0Uo",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=1ff92290efd0ffd2e6948d5d39522456%2Findex.m3u8&e=1796595434&sig=LI8LKToEJ4PS5pR0vU0nRrm2IK-Fm0tyC6mTjEwo0Uo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -3378,8 +4328,8 @@
           {
             "channel_name": "CBS Sports Network (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=634a1c2817f51944e01c462d32db815f%2Findex.m3u8&e=1796594835&sig=edIgKPLngw6Vq2TjvtJvYJDzt1Ppp6kBPaZBPeAiO6M",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=634a1c2817f51944e01c462d32db815f%2Findex.m3u8&e=1796594835&sig=edIgKPLngw6Vq2TjvtJvYJDzt1Ppp6kBPaZBPeAiO6M|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=634a1c2817f51944e01c462d32db815f%2Findex.m3u8&e=1796595434&sig=yNkxv4aSa04Ve8DT6ohMm7dbFD4oUoHDITOSP3Lgcus",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=634a1c2817f51944e01c462d32db815f%2Findex.m3u8&e=1796595434&sig=yNkxv4aSa04Ve8DT6ohMm7dbFD4oUoHDITOSP3Lgcus|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
@@ -3390,7 +4340,7 @@
         ]
       },
       {
-        "title": "LASK Linz vs Fenerbahçe",
+        "title": "LASK Linz vs Fenerbahce",
         "sport": "Football",
         "sub_category": "Europe UEFA Champions League",
         "status": "UPCOMING",
@@ -3407,7 +4357,7 @@
             "flag": "https://i.ibb.co.com/JwDc9ckh/Football.png"
           },
           "team_b": {
-            "name": "Fenerbahçe",
+            "name": "Fenerbahce",
             "flag": "https://i.ibb.co.com/JwDc9ckh/Football.png"
           }
         },
@@ -3416,8 +4366,8 @@
           {
             "channel_name": "Paramount+ (US)",
             "stream_type": "HLS",
-            "url": "https://hls.lshls.st/secure_hls.php?path=01dcaf29f853f0ca15226bbdb28b5e82%2Findex.m3u8&e=1796594835&sig=AnQGJGbd1t_kTm7i62UI0l4_nJxZLTuNfgqUh0xhVto",
-            "raw_link": "https://hls.lshls.st/secure_hls.php?path=01dcaf29f853f0ca15226bbdb28b5e82%2Findex.m3u8&e=1796594835&sig=AnQGJGbd1t_kTm7i62UI0l4_nJxZLTuNfgqUh0xhVto|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
+            "url": "https://hls.lshls.st/secure_hls.php?path=01dcaf29f853f0ca15226bbdb28b5e82%2Findex.m3u8&e=1796595436&sig=uJoXk686Zg1ZcslObsssEviaZm9krKX5_v2DSNNhKQI",
+            "raw_link": "https://hls.lshls.st/secure_hls.php?path=01dcaf29f853f0ca15226bbdb28b5e82%2Findex.m3u8&e=1796595436&sig=uJoXk686Zg1ZcslObsssEviaZm9krKX5_v2DSNNhKQI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://matchli.st/&Origin=https://matchli.st",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "https://matchli.st/",
